@@ -1,4 +1,4 @@
-# mini-projects
+# mini-projects-by-fazever（Z4R1N）
 
 个人小作品与学习资料合集。这里用来记录平时的创意实践、小工具开发，以及整理分享各类学习笔记。
 
