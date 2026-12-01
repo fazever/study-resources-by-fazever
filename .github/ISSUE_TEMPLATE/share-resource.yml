@@ -1,0 +1,53 @@
+name: 资料投稿 / 补充建议
+description: 分享新的课程资料、学习笔记，或为已有专题补充缺失文件
+title: "[投稿] "
+labels: ["resource"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享学习资料！如果你熟悉 Git，也可以直接参考 `CONTRIBUTING.md` 提交 Pull Request。
+  - type: input
+    id: topic
+    attributes:
+      label: 资料专题 / 课程名称
+      placeholder: 例如：北京理工大学 · 线性代数 / Python 数据分析笔记
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 资料分类
+      options:
+        - 大学课程复习资料
+        - 学科专题笔记
+        - 考证 / 竞赛资料
+        - 工具与学习方法指南
+        - 已有专题补充
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 内容简介与来源说明
+      description: 简述资料包含哪些内容、适用版本/年份及来源。
+      placeholder: 例如：包含 2022–2025 年期末试卷与个人整理的章节公式汇总……
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: 文件附件或获取方式
+      description: 可直接拖拽上传 PDF/Markdown 文件，或说明其他分享方式（请避免包含个人隐私与盗版商业书籍）。
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 确认资料不含个人隐私信息（学号、姓名、联系方式等）
+          required: true
+        - label: 确认资料不涉及盗版商业教材或侵权付费内容，同意以 CC BY-NC-SA 4.0 协议非商用分享
+          required: true

@@ -1,0 +1,19 @@
+name: 求资料 / 专题建议
+description: 提出希望仓库后续整理或收集的课程、学科或工具专题
+title: "[建议] "
+labels: ["request"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: 希望补充的课程或主题
+      placeholder: 例如：概率论与数理统计 / 信号与系统 / LaTeX 论文排版模板
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 具体需求说明
+      description: 可以说明学校/教材版本、重点需要的资料类型（提纲、真题、习题、笔记等）。
+    validations:
+      required: true

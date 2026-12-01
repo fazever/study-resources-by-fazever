@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 阅读贡献与整理规范
+    url: https://github.com/fazever/study-resources-by-fazever/blob/main/CONTRIBUTING.md
+    about: 提交资料或发起 PR 前，可先查看目录命名、文件格式与版权要求。

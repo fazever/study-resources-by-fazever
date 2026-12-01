@@ -1,0 +1,26 @@
+name: 勘误与错漏反馈
+description: 反馈已有笔记、试题转录、答案或链接中的错误
+title: "[勘误] "
+labels: ["errata"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: 涉及专题与文件路径
+      placeholder: 例如：BIT-complex-analysis/exams/transcripts/complex_exam_2024-2025.md
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 具体位置（题号 / 页码 / 行号）
+      placeholder: 例如：填空第 3 题 / 第 5 页
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 问题描述与建议修改
+      description: 请说明当前内容有什么问题，以及正确的表述、公式或链接。
+    validations:
+      required: true

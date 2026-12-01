@@ -5,6 +5,18 @@ desktop.ini
 ~$*
 *.tmp
 *.bak
+*.swp
+.vscode/
+.idea/
 
-# Personal handoff / local notes
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Personal handoff / local working notes
 handoff/
