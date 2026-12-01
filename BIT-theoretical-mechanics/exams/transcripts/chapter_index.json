@@ -1,0 +1,185 @@
+{
+  "textbook": "理论力学教程（北京理工大学）",
+  "chapters": [
+    {
+      "part": "第一篇 运动学",
+      "number": 1,
+      "name": "第1章 运动学基础",
+      "primary_count": 0,
+      "related_count": 2,
+      "primary_question_ids": [],
+      "related_question_ids": [
+        "2020-2021-Q2",
+        "2018-2019-Q1"
+      ]
+    },
+    {
+      "part": "第一篇 运动学",
+      "number": 2,
+      "name": "第2章 刚体的平面运动",
+      "primary_count": 4,
+      "related_count": 8,
+      "primary_question_ids": [
+        "2020-2021-Q1",
+        "2018-2019-Q1",
+        "2018-2019-Q2",
+        "2017-2018-Q1"
+      ],
+      "related_question_ids": [
+        "2022-2023-Q1",
+        "2021-2022-Q1",
+        "2021-2022-Q4",
+        "2021-2022-Q5",
+        "2020-2021-Q6",
+        "2018-2019-Q4",
+        "2017-2018-Q2",
+        "2017-2018-Q6"
+      ]
+    },
+    {
+      "part": "第一篇 运动学",
+      "number": 3,
+      "name": "第3章 复合运动",
+      "primary_count": 4,
+      "related_count": 4,
+      "primary_question_ids": [
+        "2022-2023-Q1",
+        "2021-2022-Q1",
+        "2020-2021-Q2",
+        "2017-2018-Q2"
+      ],
+      "related_question_ids": [
+        "2022-2023-Q5",
+        "2018-2019-Q2",
+        "2018-2019-Q6",
+        "2017-2018-Q5"
+      ]
+    },
+    {
+      "part": "第二篇 静力学",
+      "number": 4,
+      "name": "第4章 静力学基本概念",
+      "primary_count": 0,
+      "related_count": 0,
+      "primary_question_ids": [],
+      "related_question_ids": []
+    },
+    {
+      "part": "第二篇 静力学",
+      "number": 5,
+      "name": "第5章 力系的简化",
+      "primary_count": 0,
+      "related_count": 5,
+      "primary_question_ids": [],
+      "related_question_ids": [
+        "2022-2023-Q2",
+        "2021-2022-Q2",
+        "2020-2021-Q3",
+        "2018-2019-Q3",
+        "2017-2018-Q3"
+      ]
+    },
+    {
+      "part": "第二篇 静力学",
+      "number": 6,
+      "name": "第6章 力系的平衡",
+      "primary_count": 5,
+      "related_count": 0,
+      "primary_question_ids": [
+        "2022-2023-Q2",
+        "2021-2022-Q2",
+        "2020-2021-Q3",
+        "2018-2019-Q3",
+        "2017-2018-Q3"
+      ],
+      "related_question_ids": []
+    },
+    {
+      "part": "第三篇 动力学",
+      "number": 7,
+      "name": "第7章 动力学基础",
+      "primary_count": 0,
+      "related_count": 0,
+      "primary_question_ids": [],
+      "related_question_ids": []
+    },
+    {
+      "part": "第三篇 动力学",
+      "number": 8,
+      "name": "第8章 动能定理",
+      "primary_count": 2,
+      "related_count": 4,
+      "primary_question_ids": [
+        "2020-2021-Q5-BC",
+        "2018-2019-Q5"
+      ],
+      "related_question_ids": [
+        "2022-2023-Q4",
+        "2021-2022-Q4",
+        "2020-2021-Q5-A",
+        "2017-2018-Q5"
+      ]
+    },
+    {
+      "part": "第三篇 动力学",
+      "number": 9,
+      "name": "第9章 动量原理",
+      "primary_count": 7,
+      "related_count": 2,
+      "primary_question_ids": [
+        "2022-2023-Q4",
+        "2022-2023-Q5",
+        "2021-2022-Q4",
+        "2021-2022-Q5",
+        "2020-2021-Q5-A",
+        "2020-2021-Q6",
+        "2017-2018-Q5"
+      ],
+      "related_question_ids": [
+        "2020-2021-Q5-BC",
+        "2018-2019-Q5"
+      ]
+    },
+    {
+      "part": "第三篇 动力学",
+      "number": 10,
+      "name": "第10章 达朗贝尔原理",
+      "primary_count": 2,
+      "related_count": 1,
+      "primary_question_ids": [
+        "2018-2019-Q6",
+        "2017-2018-Q6"
+      ],
+      "related_question_ids": [
+        "2020-2021-Q6"
+      ]
+    },
+    {
+      "part": "第三篇 动力学",
+      "number": 11,
+      "name": "第11章 虚位移原理",
+      "primary_count": 5,
+      "related_count": 0,
+      "primary_question_ids": [
+        "2022-2023-Q3",
+        "2021-2022-Q3",
+        "2020-2021-Q4",
+        "2018-2019-Q4",
+        "2017-2018-Q4"
+      ],
+      "related_question_ids": []
+    },
+    {
+      "part": "第三篇 动力学",
+      "number": 12,
+      "name": "第12章 动力学普遍方程和第二类拉格朗日方程",
+      "primary_count": 0,
+      "related_count": 2,
+      "primary_question_ids": [],
+      "related_question_ids": [
+        "2021-2022-Q4",
+        "2020-2021-Q5-A"
+      ]
+    }
+  ]
+}

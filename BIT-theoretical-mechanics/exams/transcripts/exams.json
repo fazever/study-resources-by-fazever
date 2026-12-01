@@ -1,0 +1,1690 @@
+{
+  "schema_version": "1.0",
+  "course": "理论力学（北京理工大学）",
+  "textbook": "理论力学教程（北京理工大学）",
+  "exam_count": 5,
+  "question_count": 29,
+  "exams": [
+    {
+      "year": "2022-2023",
+      "title": "2022-2023学年第一学期期末考试试卷",
+      "term": "第一学期期末考试",
+      "source_question_pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "source_answer_pages": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "questions": [
+        {
+          "id": "2022-2023-Q1",
+          "number": 1,
+          "label": "一",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第3章 复合运动",
+          "chapters": [
+            "第2章 刚体的平面运动",
+            "第3章 复合运动"
+          ],
+          "topics": [
+            "纯滚动",
+            "刚体平面运动",
+            "点的速度合成定理",
+            "点的加速度合成定理"
+          ],
+          "statement_md": "在图示铅垂平面机构中，半径为 $r$ 的圆盘 $D$ 在半径为 $R = 2r$ 的固定不动的凸圆轮上作纯滚动，固连于圆盘盘缘上的销钉 $B$ 放置于杆 $OA$ 的直槽内，以带动杆 $OA$ 绕定轴 $O$ 转动。已知图示位置（圆盘处于最高位置，圆盘最高点与轴 $O$ 连线为水平线，杆 $OA$、$B$ 和 $D$ 两点连线与水平线夹角均为 $30^\\circ$），圆盘的角速度为 $\\omega_0$，角加速度为 $\\alpha_0 = \\sqrt{3}\\omega_0^2$，转向都为逆时针，试求该位置杆 $OA$ 的角速度和角加速度。",
+          "figures": [
+            {
+              "id": "2022-2023_q1",
+              "page": 2,
+              "caption": "题一图",
+              "bbox_norm": [
+                0.065,
+                0.273,
+                0.395,
+                0.455
+              ],
+              "path": "assets/figures/2022-2023_q1.png"
+            }
+          ],
+          "answer_summary_md": "取逆时针为正，杆 $OA$ 的角速度和角加速度分别为\n\n$$\\omega_{OA} = -\\frac{\\omega_0}{3}, \\qquad \\alpha_{OA} = -\\frac{4\\sqrt{3}}{9}\\omega_0^2 = -\\frac{4}{9}\\alpha_0.$$\n\n即杆 $OA$ 的角速度为 $\\frac{\\omega_0}{3}$，角加速度为 $\\frac{4\\sqrt{3}}{9}\\omega_0^2$，方向均为顺时针。",
+          "solution_md": "取水平向右为 $x$ 轴正向，竖直向上为 $y$ 轴正向。由图示几何关系可得 $OB = 3r$，且\n\n$$\\boldsymbol{r}_{B/D} = \\frac{\\sqrt{3}}{2}r\\boldsymbol{i} - \\frac{1}{2}r\\boldsymbol{j}.$$\n\n圆盘中心绕 $O_1$ 运动的半径为 $R + r = 3r$。由纯滚动条件，圆盘中心的速度和加速度为\n\n$$\\boldsymbol{v}_D = -r\\omega_0\\boldsymbol{i}, \\qquad \\boldsymbol{a}_D = -r\\alpha_0\\boldsymbol{i} - \\frac{1}{3}r\\omega_0^2\\boldsymbol{j}.$$\n\n销钉 $B$ 固连于圆盘，故\n\n$$\\boldsymbol{v}_B = \\boldsymbol{v}_D + \\boldsymbol{\\omega}_0 \\times \\boldsymbol{r}_{B/D} = -\\frac{1}{2}r\\omega_0\\boldsymbol{i} + \\frac{\\sqrt{3}}{2}r\\omega_0\\boldsymbol{j}.$$\n\n沿 $O$ 指向 $B$ 取单位矢量 $\\boldsymbol{e}$，其法向单位矢量为 $\\boldsymbol{n}$，则\n\n$$\\boldsymbol{e} = -\\frac{\\sqrt{3}}{2}\\boldsymbol{i} - \\frac{1}{2}\\boldsymbol{j}, \\qquad \\boldsymbol{n} = \\frac{1}{2}\\boldsymbol{i} - \\frac{\\sqrt{3}}{2}\\boldsymbol{j}.$$\n\n由销钉在直槽内的速度关系，有 $\\boldsymbol{v}_B = \\dot{s}\\boldsymbol{e} + s\\omega_{OA}\\boldsymbol{n}$。将速度投影到 $\\boldsymbol{e}$、$\\boldsymbol{n}$ 方向，得 $\\dot{s} = 0$，且\n\n$$\\omega_{OA} = \\frac{\\boldsymbol{v}_B \\cdot \\boldsymbol{n}}{OB} = -\\frac{\\omega_0}{3}.$$\n\n销钉 $B$ 的加速度为\n\n$$\\boldsymbol{a}_B = \\boldsymbol{a}_D + \\boldsymbol{\\alpha}_0 \\times \\boldsymbol{r}_{B/D} - \\omega_0^2\\boldsymbol{r}_{B/D}.$$\n\n代入 $\\alpha_0 = \\sqrt{3}\\omega_0^2$，得\n\n$$\\boldsymbol{a}_B = -\\sqrt{3}r\\omega_0^2\\boldsymbol{i} + \\frac{5}{3}r\\omega_0^2\\boldsymbol{j}.$$\n\n由于此时 $\\dot{s} = 0$，将直槽加速度关系投影到 $\\boldsymbol{n}$ 方向，有 $\\boldsymbol{a}_B \\cdot \\boldsymbol{n} = OB\\,\\alpha_{OA}$，因此\n\n$$\\alpha_{OA} = \\frac{\\boldsymbol{a}_B \\cdot \\boldsymbol{n}}{3r} = -\\frac{4\\sqrt{3}}{9}\\omega_0^2.$$\n\n负号表示杆 $OA$ 的角速度和角加速度均为顺时针方向。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            2
+          ],
+          "source_answer_pages": [
+            6
+          ],
+          "year": "2022-2023",
+          "exam_title": "2022-2023学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2022-2023-Q2",
+          "number": 2,
+          "label": "二",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第6章 力系的平衡",
+          "chapters": [
+            "第5章 力系的简化",
+            "第6章 力系的平衡"
+          ],
+          "topics": [
+            "平面物系平衡",
+            "固定端约束力",
+            "三角形分布载荷",
+            "二力杆"
+          ],
+          "statement_md": "图示平面结构由直杆 $OA$、$AB$、$CD$、$CE$ 在连接处相互铰接组成，已知 $F = 4qa$，$M = 3qa^2$，若不计自重和摩擦，试用力系平衡法求固定端 $O$ 处的约束力。",
+          "figures": [
+            {
+              "id": "2022-2023_q2",
+              "page": 3,
+              "caption": "题二图",
+              "bbox_norm": [
+                0.03,
+                0.065,
+                0.39,
+                0.305
+              ],
+              "path": "assets/figures/2022-2023_q2.png"
+            }
+          ],
+          "answer_summary_md": "固定端 $O$ 处的约束力为：水平分力 $F_{Ox} = 3qa$，方向向左；竖直分力 $F_{Oy} = \\frac{9}{4}qa$，方向向上；约束力偶矩 $M_O = \\frac{7}{2}qa^2$，方向逆时针。",
+          "solution_md": "取向右、向上及逆时针为正。三角形分布载荷的合力为 $Q = \\frac{1}{2}q \\cdot 6a = 3qa$，方向向右，作用点在 $C$ 点上方 $4a$ 处。图示力偶 $M$ 为顺时针。\n\n取杆 $AB$ 为研究对象，设 $B$ 点对杆 $AB$ 的作用力为 $B_x$、$B_y$。由 $\\sum M_A = 0$，得 $3aB_y - M = 0$，故 $B_y = qa$。\n\n取杆 $CE$ 为研究对象，其 $B$ 点受力为 $-B_x$、$-B_y$。由 $\\sum M_C = 0$，得 $3aB_x - 4aQ = 0$，故 $B_x = 4qa$。再由 $\\sum F_x = 0$，得杆 $CD$ 在 $C$ 点对杆 $CE$ 的水平分力为 $Q_C = B_x - Q = qa$，方向向右。\n\n杆 $CD$ 为二力杆，水平、竖直投影分别为 $4a$、$3a$，故其在 $D$ 点对杆 $OA$ 的作用力分量为 $D_x = -qa$、$D_y = \\frac{3}{4}qa$。由杆 $AB$ 的平衡可知，其在 $A$ 点对杆 $OA$ 的作用力分量为 $A_x = 4qa$、$A_y = qa$。\n\n取杆 $OA$ 为研究对象，将集中力 $\\boldsymbol{F}$ 计入 $D$ 点受力，由平衡方程得\n\n$$F_{Ox} + 4qa - qa = 0,$$\n\n$$F_{Oy} + qa + \\frac{3}{4}qa - 4qa = 0,$$\n\n$$M_O + 3a \\cdot qa + 2a \\cdot \\frac{3}{4}qa - 2a \\cdot 4qa = 0.$$\n\n解得 $F_{Ox} = -3qa$，$F_{Oy} = \\frac{9}{4}qa$，$M_O = \\frac{7}{2}qa^2$，方向如上所述。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            2,
+            3
+          ],
+          "source_answer_pages": [
+            6,
+            7
+          ],
+          "year": "2022-2023",
+          "exam_title": "2022-2023学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2022-2023-Q3",
+          "number": 3,
+          "label": "三",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第11章 虚位移原理",
+          "chapters": [
+            "第11章 虚位移原理"
+          ],
+          "topics": [
+            "虚位移原理",
+            "解除约束法",
+            "二力杆内力",
+            "三角形分布载荷"
+          ],
+          "statement_md": "在图示平面结构中，固连于直角弯杆 $OE$ 上的销钉 $C$ 放置于杆 $GH$ 的光滑直槽内，其几何尺寸和所受载荷如图所示，且 $M = 3qa^2$。若铰链 $O$、$A$、$B$、$G$ 处光滑，且不计自重和摩擦，试用虚位移原理求杆 $AB$ 的内力。",
+          "figures": [
+            {
+              "id": "2022-2023_q3",
+              "page": 3,
+              "caption": "题三图",
+              "bbox_norm": [
+                0.015,
+                0.622,
+                0.378,
+                0.88
+              ],
+              "path": "assets/figures/2022-2023_q3.png"
+            }
+          ],
+          "answer_summary_md": "杆 $AB$ 的内力为 $N = \\frac{5}{12}qa$，为压力。",
+          "solution_md": "杆 $AB$ 为二力杆。解除杆 $AB$ 的约束，以轴向拉力 $N$ 代替其作用。\n\n设弯杆 $OE$ 绕 $O$ 逆时针虚转角为 $\\delta\\theta$，杆 $GH$ 绕 $G$ 逆时针虚转角为 $\\delta\\varphi$。由销钉 $C$ 与光滑直槽的水平方向虚位移相等，得 $3a\\delta\\theta = 4a\\delta\\varphi$，即 $\\delta\\varphi = \\frac{3}{4}\\delta\\theta$。\n\n图示位置处，$A$、$B$ 的虚位移均为水平位移，取向右为正，则 $\\delta x_A = -3a\\delta\\theta$，$\\delta x_B = -a\\delta\\varphi$。\n\n由 $AB = 5a$，杆长的虚变化为 $\\delta l = \\frac{4}{5}(\\delta x_B - \\delta x_A) = \\frac{9}{5}a\\delta\\theta$。\n\n三角形分布载荷的合力为 $Q = \\frac{3}{2}qa$，方向向左，作用点距 $G$ 为 $2a$，故其虚功为 $Q \\cdot 2a\\delta\\varphi$。图示力偶 $M$ 为顺时针方向，由虚位移原理得\n\n$$-M\\delta\\theta + \\frac{3}{2}qa \\cdot 2a\\delta\\varphi - N\\delta l = 0.$$\n\n代入 $M = 3qa^2$ 及上述关系，得 $-3qa^2 + \\frac{9}{4}qa^2 - \\frac{9}{5}Na = 0$，解得 $N = -\\frac{5}{12}qa$。负号表明杆 $AB$ 受压，故压力大小为 $\\frac{5}{12}qa$。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            3
+          ],
+          "source_answer_pages": [
+            7
+          ],
+          "year": "2022-2023",
+          "exam_title": "2022-2023学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2022-2023-Q4",
+          "number": 4,
+          "label": "四",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第8章 动能定理",
+            "第9章 动量原理"
+          ],
+          "topics": [
+            "碰撞与冲量",
+            "动量定理与动量守恒",
+            "动量矩定理",
+            "机械能守恒"
+          ],
+          "statement_md": "图示铅垂平面内系统，由可沿光滑水平滑道滑动的质量为 $m$ 的滑块 $A$ 与质量为 $m_1 = 2m$、长度为 $l$ 的均质细直杆 $AB$ 光滑铰接而成，系统初始静止于最低位置。试求在杆的何处作用多大的水平向左的冲量 $\\vec{I}$ 可使系统碰撞结束时，杆 $AB$ 获得角速度 $\\omega_0$（转向为顺时针），滑块 $A$ 获得速度 $v_0 = \\frac{4}{3}l\\omega_0$（水平向左）。若 $\\omega_0 = \\sqrt{\\frac{18g}{l}}$（其中 $g$ 为重力加速度的大小），求杆 $AB$ 发生 $90^\\circ$ 转角，即杆 $AB$ 运动至水平向左位置时，滑块 $A$ 的速度和杆 $AB$ 的角速度。",
+          "figures": [
+            {
+              "id": "2022-2023_q4",
+              "page": 4,
+              "caption": "题四图",
+              "bbox_norm": [
+                0.095,
+                0.397,
+                0.435,
+                0.583
+              ],
+              "path": "assets/figures/2022-2023_q4.png"
+            }
+          ],
+          "answer_summary_md": "冲量应作用在距铰点 $A$ 向下 $b = \\frac{2}{5}l$ 处，大小为 $I = 5ml\\omega_0$，方向水平向左。\n\n当 $\\omega_0 = \\sqrt{\\frac{18g}{l}}$，杆转至水平向左位置时，滑块速度为 $v_A = 5\\sqrt{2gl}$，方向水平向左；杆的角速度为 $\\omega = \\sqrt{\\frac{6g}{l}}$，转向为顺时针。",
+          "solution_md": "取水平向左为速度正方向，顺时针为角速度正方向。冲量结束时，杆质心 $C$ 的速度为 $v_C = v_0 + \\frac{l}{2}\\omega_0 = \\frac{11}{6}l\\omega_0$。\n\n由系统水平方向的动量定理，$I = mv_0 + 2mv_C = 5ml\\omega_0$。\n\n冲量作用瞬间，取初始铰点 $A$ 所在的固定点为矩心。由系统的动量矩定理，$Ib = J_C\\omega_0 + 2mv_C\\frac{l}{2}$，其中 $J_C = \\frac{1}{12}(2m)l^2 = \\frac{1}{6}ml^2$。故 $Ib = 2ml^2\\omega_0$，得 $b = \\frac{2}{5}l$。\n\n冲量结束后，系统水平方向动量守恒。杆水平时，质心与滑块的水平分速度相同，故 $3mv_A = mv_0 + 2mv_C = 5ml\\omega_0$，即 $v_A = \\frac{5}{3}l\\omega_0 = 5\\sqrt{2gl}$，方向水平向左。\n\n杆水平时，质心竖直速度大小为 $\\frac{l}{2}\\omega$，质心上升 $\\frac{l}{2}$。由机械能守恒，\n\n$$\\frac{1}{2}mv_0^2 + \\frac{1}{2}(2m)v_C^2 + \\frac{1}{2}J_C\\omega_0^2 = \\frac{1}{2}(3m)v_A^2 + \\frac{1}{2}(2m)\\left(\\frac{l}{2}\\omega\\right)^2 + \\frac{1}{2}J_C\\omega^2 + mgl.$$\n\n代入并整理得 $\\frac{13}{3}ml^2\\omega_0^2 = \\frac{25}{6}ml^2\\omega_0^2 + \\frac{1}{3}ml^2\\omega^2 + mgl$，因此 $\\omega^2 = \\frac{1}{2}\\omega_0^2 - \\frac{3g}{l} = \\frac{6g}{l}$，即 $\\omega = \\sqrt{\\frac{6g}{l}}$，转向为顺时针。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            4
+          ],
+          "source_answer_pages": [
+            7,
+            8
+          ],
+          "year": "2022-2023",
+          "exam_title": "2022-2023学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2022-2023-Q5",
+          "number": 5,
+          "label": "五",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第3章 复合运动",
+            "第9章 动量原理"
+          ],
+          "topics": [
+            "刚体平面运动微分方程",
+            "定轴转动微分方程",
+            "纯滚动",
+            "瞬时动力学",
+            "点的加速度合成定理"
+          ],
+          "statement_md": "图示铅垂平面系统中，半径为 $r$ 的均质圆盘 $B$ 和长度为 $l = 3\\sqrt{3}r$ 的均质细直杆 $OA$ 的质量都为 $m$，圆盘可在半径为 $R = 4r$ 的固定不动的凹圆面上作纯滚动，杆 $OA$ 可绕定轴 $O$ 转动，圆盘与杆光滑接触。若系统于图示位置无初速度释放，试求释放瞬时：（1）杆 $OA$ 对圆盘 $B$ 的作用力；（2）圆盘 $B$ 的角加速度；（3）圆心 $B$ 相对于杆 $OA$ 的运动的加速度。",
+          "figures": [
+            {
+              "id": "2022-2023_q5",
+              "page": 5,
+              "caption": "题五图",
+              "bbox_norm": [
+                0.025,
+                0.06,
+                0.455,
+                0.27
+              ],
+              "path": "assets/figures/2022-2023_q5.png"
+            }
+          ],
+          "answer_summary_md": "杆 $OA$ 对圆盘 $B$ 的作用力大小为 $\\frac{2}{3}mg$，方向铅垂向下。\n\n圆盘的角加速度为\n\n$$\\alpha_B = \\frac{5g}{9r},$$\n\n方向为顺时针。\n\n圆心 $B$ 相对于杆 $OA$ 的运动加速度为\n\n$$a_{B/OA} = \\frac{10g}{9\\sqrt{3}} = \\frac{10\\sqrt{3}}{27}g,$$\n\n方向沿杆由 $O$ 指向 $A$。",
+          "solution_md": "由图示几何关系，接触点到转轴的距离为 $OD = \\sqrt{3}r = l/3$。取圆心沿凹圆面切线向右下方的加速度为 $a$，则\n\n$$\\mathbf{a}_B = a\\left(\\frac{\\sqrt{3}}{2}\\mathbf{i} - \\frac{1}{2}\\mathbf{j}\\right).$$\n\n设杆对圆盘的压力为 $P$，圆盘与凹圆面间的摩擦力沿正切线方向为 $F$。释放瞬时圆盘角速度为零，纯滚动条件给出 $\\alpha_B = -a/r$，负号表示顺时针。\n\n圆盘沿切线方向的动力学方程及绕圆心的转动方程分别为\n\n$$ma = \\frac{mg + P}{2} + F, \\qquad \\frac{1}{2}mr^2\\left(-\\frac{a}{r}\\right) = rF.$$\n\n由此得 $F = -ma/2$，故\n\n$$a = \\frac{mg + P}{3m}.$$\n\n设杆的角加速度为 $\\beta$，取逆时针为正。接触点法向加速度相等，故\n\n$$\\beta\\,OD = -\\frac{a}{2}, \\qquad \\beta = -\\frac{a}{2\\sqrt{3}r}.$$\n\n杆绕定轴 $O$ 的转动方程为\n\n$$P\\sqrt{3}r - mg\\frac{l}{2} = \\frac{1}{3}ml^2\\beta.$$\n\n代入 $l = 3\\sqrt{3}r$ 及 $\\beta = -a/(2\\sqrt{3}r)$，得 $P = \\frac{3}{2}m(g - a)$。再与 $a = (mg + P)/(3m)$ 联立，解得\n\n$$a = \\frac{5g}{9}, \\qquad P = \\frac{2}{3}mg.$$\n\n因此圆盘角加速度大小为\n\n$$|\\alpha_B| = \\frac{a}{r} = \\frac{5g}{9r},$$\n\n方向为顺时针。\n\n释放瞬时杆的角速度为零。圆心相对于杆的加速度沿杆方向，利用加速度合成关系可得\n\n$$a_{B/OA} = \\frac{2a}{\\sqrt{3}} = \\frac{10g}{9\\sqrt{3}} = \\frac{10\\sqrt{3}}{27}g,$$\n\n方向由 $O$ 指向 $A$。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            4,
+            5
+          ],
+          "source_answer_pages": [
+            8,
+            9
+          ],
+          "year": "2022-2023",
+          "exam_title": "2022-2023学年第一学期期末考试试卷"
+        }
+      ]
+    },
+    {
+      "year": "2021-2022",
+      "title": "2021-2022学年第一学期期末考试试卷",
+      "term": "第一学期期末考试",
+      "source_question_pages": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "source_answer_pages": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "questions": [
+        {
+          "id": "2021-2022-Q1",
+          "number": 1,
+          "label": "一",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第3章 复合运动",
+          "chapters": [
+            "第2章 刚体的平面运动",
+            "第3章 复合运动"
+          ],
+          "topics": [
+            "刚体平面运动",
+            "纯滚动",
+            "点的复合运动",
+            "速度合成定理",
+            "加速度合成定理",
+            "科氏加速度"
+          ],
+          "statement_md": "在图示铅垂平面机构中，以匀角速度 $\\omega_0$ 绕水平轴 $O$ 作顺时针转动的长度为 $l = \\sqrt{3}r$ 的直杆 $OE$ 与套筒 $E$ 垂直焊接，可沿套筒 $E$ 滑动的直杆 $BD$ 在 $B$ 端与半径为 $R_1 = \\sqrt{3}r$ 的圆盘 $A$ 铰接，圆盘 $A$ 在半径为 $R_2 = 3\\sqrt{3}r$ 的固定不动的凹圆面上作纯滚动，且 $AB = r$，试求图示位置（$A$、$B$、$O$ 处于同一水平直线上，$BD$ 与水平线夹角为 $30^\\circ$）圆盘 $A$ 的角速度与角加速度。",
+          "figures": [
+            {
+              "id": "2021-2022_q1",
+              "page": 10,
+              "caption": "题一图",
+              "bbox_norm": [
+                0.09,
+                0.253,
+                0.485,
+                0.448
+              ],
+              "path": "assets/figures/2021-2022_q1.png"
+            }
+          ],
+          "answer_summary_md": "圆盘 $A$ 的角速度为\n\n$$\\omega_A = \\sqrt{3}\\omega_0$$\n\n方向为逆时针。\n\n圆盘 $A$ 的角加速度为\n\n$$\\alpha_A = \\left(3 - \\frac{5\\sqrt{3}}{4}\\right)\\omega_0^2$$\n\n方向为逆时针。",
+          "solution_md": "取水平向右为 $x$ 轴正向、竖直向上为 $y$ 轴正向，规定逆时针转动为正。杆 $BD$ 方向的单位矢量及其法向单位矢量分别为\n\n$$\\boldsymbol{u} = \\left(\\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right), \\quad \\boldsymbol{n} = \\left(-\\frac{1}{2}, \\frac{\\sqrt{3}}{2}\\right)$$\n\n由几何关系，点 $E$ 的高度为 $l\\sin 60^\\circ = 3r/2$，故\n\n$$BE = \\frac{3r/2}{\\sin 30^\\circ} = 3r$$\n\n设圆心 $A$ 的水平速度为 $V$。圆盘在固定凹圆面内纯滚动，故\n\n$$\\omega_A = -\\frac{V}{R_1} = -\\frac{V}{\\sqrt{3}r}$$\n\n点 $B$ 的速度为\n\n$$\\boldsymbol{v}_B = \\boldsymbol{v}_A + \\boldsymbol{\\omega}_A \\times AB = \\left(V, -\\frac{V}{\\sqrt{3}}\\right)$$\n\n套筒随杆 $OE$ 顺时针转动，杆 $BD$ 的角速度为 $-\\omega_0$。将相对速度关系沿 $\\boldsymbol{n}$ 方向投影，且 $\\boldsymbol{v}_E \\cdot \\boldsymbol{n} = 0$，得\n\n$$0 = \\boldsymbol{v}_B \\cdot \\boldsymbol{n} + BE(-\\omega_0) = -V - 3r\\omega_0$$\n\n故 $V = -3r\\omega_0$，于是\n\n$$\\omega_A = -\\frac{V}{\\sqrt{3}r} = \\sqrt{3}\\omega_0$$\n\n圆心 $A$ 的运动轨迹半径为\n\n$$R_2 - R_1 = 2\\sqrt{3}r$$\n\n因此图示瞬时圆心的法向加速度为\n\n$$a_{Ay} = \\frac{V^2}{R_2 - R_1} = \\frac{3\\sqrt{3}}{2}r\\omega_0^2$$\n\n设 $a_{Ax} = a$。由纯滚动条件沿切向求导，得\n\n$$\\alpha_A = -\\frac{a}{\\sqrt{3}r}$$\n\n又因 $\\omega_A = \\sqrt{3}\\omega_0$，点 $B$ 的加速度为\n\n$$\\boldsymbol{a}_B = \\left(a - 3r\\omega_0^2, \\frac{3\\sqrt{3}}{2}r\\omega_0^2 - \\frac{a}{\\sqrt{3}}\\right)$$\n\n故其沿 $\\boldsymbol{n}$ 方向的分量为\n\n$$\\boldsymbol{a}_B \\cdot \\boldsymbol{n} = -a + \\frac{15}{4}r\\omega_0^2$$\n\n此时杆相对套筒的滑动速度为 $\\dot{s} = 2\\sqrt{3}r\\omega_0$，且 $\\boldsymbol{a}_E \\cdot \\boldsymbol{n} = -\\sqrt{3}r\\omega_0^2$。将相对加速度关系沿 $\\boldsymbol{n}$ 投影：\n\n$$-\\sqrt{3}r\\omega_0^2 = -a + \\frac{15}{4}r\\omega_0^2 + 2\\left(2\\sqrt{3}r\\omega_0\\right)(-\\omega_0)$$\n\n解得\n\n$$a = \\left(\\frac{15}{4} - 3\\sqrt{3}\\right)r\\omega_0^2$$\n\n所以\n\n$$\\alpha_A = -\\frac{a}{\\sqrt{3}r} = \\left(3 - \\frac{5\\sqrt{3}}{4}\\right)\\omega_0^2$$\n\n其值为正，故角加速度方向为逆时针。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            10
+          ],
+          "source_answer_pages": [
+            14,
+            15
+          ],
+          "year": "2021-2022",
+          "exam_title": "2021-2022学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2021-2022-Q2",
+          "number": 2,
+          "label": "二",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第6章 力系的平衡",
+          "chapters": [
+            "第5章 力系的简化",
+            "第6章 力系的平衡"
+          ],
+          "topics": [
+            "平面任意力系",
+            "物系平衡",
+            "分布载荷简化",
+            "支座约束反力"
+          ],
+          "statement_md": "图示平面结构由直角弯杆 $OA$、$BD$ 和直杆 $AB$ 组成，$A$、$B$ 为铰链，系统的几何尺寸以及所受到的载荷如图所示，且 $F = 2qa$，$M = 3qa^2$，若不计自重和摩擦，试用力系平衡法求该结构在 $O$、$C$、$D$ 处所受到的约束力。",
+          "figures": [
+            {
+              "id": "2021-2022_q2",
+              "page": 11,
+              "caption": "题二图",
+              "bbox_norm": [
+                0.01,
+                0.06,
+                0.43,
+                0.285
+              ],
+              "path": "assets/figures/2021-2022_q2.png"
+            }
+          ],
+          "answer_summary_md": "取水平向右、竖直向上为正，则结构所受各约束力为：\n\n$$O_x = -qa, \\quad O_y = -\\frac{qa}{\\sqrt{3}}$$\n\n即 $O$ 处水平约束力为 $qa$，方向向左；竖直约束力为 $\\frac{qa}{\\sqrt{3}}$，方向向下。\n\n$$C_x = 2qa, \\quad C_y = 0$$\n\n即 $C$ 处约束力为 $2qa$，方向向右。\n\n$$D_x = -3qa, \\quad D_y = \\frac{4qa}{\\sqrt{3}}$$\n\n即 $D$ 处水平约束力为 $3qa$，方向向左；竖直约束力为 $\\frac{4qa}{\\sqrt{3}}$，方向向上。",
+          "solution_md": "取水平向右、竖直向上及逆时针力矩为正。设直杆 $AB$ 在铰链 $A$、$B$ 处所受力分别为 $(A_x, A_y)$、$(B_x, B_y)$。\n\n对杆 $AB$ 列平衡方程。由对 $A$ 点取矩，有 $-2aB_x - aF = 0$，故 $B_x = -\\frac{F}{2}$。再由水平方向平衡得 $A_x = -\\frac{F}{2}$，竖直方向平衡得 $A_y + B_y = 0$。\n\n对弯杆 $OA$ 取矩，由 $\\sum M_O = 0$ 得 $-\\sqrt{3}aA_y - \\frac{Fa}{2} = 0$，故 $A_y = -\\frac{F}{2\\sqrt{3}}$。\n\n由弯杆 $OA$ 的平衡，有 $O_x = -\\frac{F}{2}$，$O_y = -\\frac{F}{2\\sqrt{3}}$。代入 $F = 2qa$，得\n\n$$O_x = -qa, \\quad O_y = -\\frac{qa}{\\sqrt{3}}.$$\n\n三角形分布载荷的合力为 $Q = \\frac{1}{2}q \\cdot 2\\sqrt{3}a = \\sqrt{3}qa$，作用点距 $B$ 点 $\\frac{2\\sqrt{3}a}{3}$。杆 $BD$ 在 $B$ 点所受力为 $\\left(\\frac{F}{2}, -\\frac{F}{2\\sqrt{3}}\\right)$。\n\n对弯杆 $BD$ 取 $D$ 点矩，有\n\n$$-\\frac{Fa}{2} + \\frac{4\\sqrt{3}a}{3}Q - 3aC_x + M = 0.$$\n\n代入 $F = 2qa$、$Q = \\sqrt{3}qa$、$M = 3qa^2$，解得 $C_x = 2qa$。\n\n由弯杆 $BD$ 的水平及竖直方向平衡，有 $D_x + C_x + \\frac{F}{2} = 0$，$D_y - \\frac{F}{2\\sqrt{3}} - Q = 0$，故\n\n$$D_x = -3qa, \\quad D_y = \\frac{4qa}{\\sqrt{3}}.$$",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            10,
+            11
+          ],
+          "source_answer_pages": [
+            15,
+            16
+          ],
+          "year": "2021-2022",
+          "exam_title": "2021-2022学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2021-2022-Q3",
+          "number": 3,
+          "label": "三",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第11章 虚位移原理",
+          "chapters": [
+            "第11章 虚位移原理"
+          ],
+          "topics": [
+            "虚位移原理",
+            "解除约束法",
+            "虚位移关系",
+            "固定端约束力偶矩",
+            "分布载荷虚功"
+          ],
+          "statement_md": "图示平面结构由直杆 $OD$ 及直角弯杆 $AC$ 和 $BD$ 相互铰接而成，$A$、$B$ 为活动铰支座，其几何尺寸和所受载荷如图所示。若不计自重和摩擦，试用虚位移原理求固定端 $O$ 处的约束力偶矩。",
+          "figures": [
+            {
+              "id": "2021-2022_q3",
+              "page": 11,
+              "caption": "题三图",
+              "bbox_norm": [
+                0.01,
+                0.602,
+                0.465,
+                0.88
+              ],
+              "path": "assets/figures/2021-2022_q3.png"
+            }
+          ],
+          "answer_summary_md": "固定端 $O$ 处的约束力偶矩为\n\n$$M_O = 15qa^2$$\n\n方向为顺时针。",
+          "solution_md": "将固定端 $O$ 的转动约束解除，设直杆 $OD$ 绕 $O$ 作逆时针虚转角 $\\delta\\theta$。则铰点 $C$、$D$ 的水平虚位移分别为 $\\delta x_C = -6a\\delta\\theta$、$\\delta x_D = -9a\\delta\\theta$。\n\n杆 $AC$ 中，支座 $A$ 只能沿竖直方向移动。由刚体虚位移关系得杆 $AC$ 的虚转角为 $\\delta\\varphi_{AC} = 2\\delta\\theta$。\n\n杆 $AC$ 上三角形分布载荷的合力为 $F_1 = \\frac{1}{2} \\cdot 3a \\cdot 2q = 3qa$，方向向上，作用点距 $C$ 水平距离为 $2a$。该点的竖直虚位移为 $\\delta y_1 = -2a\\delta\\varphi_{AC} = -4a\\delta\\theta$。\n\n杆 $BD$ 中，支座 $B$ 只能沿水平方向移动。由 $B$、$D$ 两点的虚位移条件可知 $\\delta\\varphi_{BD} = 0$，故杆 $BD$ 作水平平移，各点均有 $\\delta x = -9a\\delta\\theta$。\n\n杆 $BD$ 上三角形分布载荷的合力为 $F_2 = \\frac{1}{2} \\cdot 6a \\cdot q = 3qa$，方向向左。\n\n由虚位移原理，\n\n$$M_O\\delta\\theta + (3qa)(-4a\\delta\\theta) + (-3qa)(-9a\\delta\\theta) = 0$$\n\n解得 $M_O = -15qa^2$。负号表示其方向与假设的逆时针方向相反，故约束力偶矩为 $15qa^2$，方向顺时针。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            11
+          ],
+          "source_answer_pages": [
+            16
+          ],
+          "year": "2021-2022",
+          "exam_title": "2021-2022学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2021-2022-Q4",
+          "number": 4,
+          "label": "四",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第2章 刚体的平面运动",
+            "第8章 动能定理",
+            "第9章 动量原理",
+            "第12章 动力学普遍方程和第二类拉格朗日方程"
+          ],
+          "topics": [
+            "刚体平面运动",
+            "系统动能",
+            "系统动量",
+            "对定点的动量矩",
+            "冲量",
+            "广义动量",
+            "广义冲量"
+          ],
+          "statement_md": "图示系统处于同一铅垂平面内，沿水平地面以角速度 $\\omega$（转向为顺时针）作纯滚动的均质圆盘 $A$ 的质量为 $m_1 = 3m$，半径为 $R = 2r$，$AB = r$；均质细直杆 $BD$ 的质量为 $m$，长度 $l = 6r$；不计质量的滑块 $D$ 沿倾角为 $60^\\circ$ 的滑道滑动。试求图示位置（$A$、$B$ 连线处于铅垂位置，杆 $BD$ 与水平线夹角为 $30^\\circ$）：（1）系统的动能；（2）系统的动量；（3）系统对圆盘与地面接触点 $P$ 的动量矩；（4）若不计铰链 $B$、$D$ 和滑道处摩擦，在圆盘中心作用一多大的水平向左的冲量 $\\vec{I}$，可使系统瞬时静止。",
+          "figures": [
+            {
+              "id": "2021-2022_q4",
+              "page": 12,
+              "caption": "题四图",
+              "bbox_norm": [
+                0.07,
+                0.402,
+                0.59,
+                0.672
+              ],
+              "path": "assets/figures/2021-2022_q4.png"
+            }
+          ],
+          "answer_summary_md": "系统动能为\n\n$$T = \\frac{51}{4}mr^2\\omega^2.$$\n\n取水平向右为 $\\mathbf{i}$ 方向、铅垂向上为 $\\mathbf{j}$ 方向，则系统动量为\n\n$$\\mathbf{p} = \\frac{mr\\omega}{4}\\left(33\\mathbf{i} + 3\\sqrt{3}\\mathbf{j}\\right).$$\n\n取垂直图面向外为 $\\mathbf{k}$ 方向，系统对接触点 $P$ 的动量矩为\n\n$$\\mathbf{H}_P = -\\frac{93}{4}mr^2\\omega\\mathbf{k},$$\n\n即大小为 $\\frac{93}{4}mr^2\\omega$，方向为顺时针。\n\n所需冲量大小为\n\n$$I = \\frac{51}{4}mr\\omega,$$\n\n方向水平向左，即\n\n$$\\mathbf{I} = -\\frac{51}{4}mr\\omega\\mathbf{i}.$$",
+          "solution_md": "圆盘作纯滚动，圆心 $A$ 的速度为 $\\mathbf{v}_A = R\\omega\\mathbf{i} = 2r\\omega\\mathbf{i}$。由于 $AB = r$ 且此时铅垂向上，故\n\n$$\\mathbf{v}_B = \\mathbf{v}_A + \\boldsymbol{\\omega}_A \\times AB = 3r\\omega\\mathbf{i}.$$\n\n设杆 $BD$ 的角速度为 $\\omega_{BD}$，取逆时针为正。根据刚体速度关系，\n\n$$\\mathbf{v}_D = \\mathbf{v}_B + \\omega_{BD}\\mathbf{k} \\times BD.$$\n\n因 $BD = 6r$、杆与水平线夹角为 $30^\\circ$，且滑块 $D$ 的速度沿 $60^\\circ$ 滑道，比较水平、铅垂速度分量得\n\n$$\\omega_{BD} = \\frac{\\omega}{2}.$$\n\n杆质心记为 $C$，则\n\n$$\\mathbf{v}_C = \\mathbf{v}_B + \\frac{\\omega}{2}\\mathbf{k} \\times BC = \\frac{9}{4}r\\omega\\mathbf{i} + \\frac{3\\sqrt{3}}{4}r\\omega\\mathbf{j},$$\n\n从而 $v_C^2 = \\frac{27}{4}r^2\\omega^2$。\n\n圆盘和杆对各自质心的转动惯量分别为\n\n$$J_A = \\frac{1}{2}m_1 R^2 = 6mr^2, \\quad J_C = \\frac{1}{12}ml^2 = 3mr^2.$$\n\n系统动能为\n\n$$T = \\frac{1}{2}m_1 v_A^2 + \\frac{1}{2}J_A\\omega^2 + \\frac{1}{2}mv_C^2 + \\frac{1}{2}J_C\\omega_{BD}^2 = \\frac{51}{4}mr^2\\omega^2.$$\n\n系统动量为\n\n$$\\mathbf{p} = m_1\\mathbf{v}_A + m\\mathbf{v}_C = \\frac{mr\\omega}{4}\\left(33\\mathbf{i} + 3\\sqrt{3}\\mathbf{j}\\right).$$\n\n对圆盘，有\n\n$$\\mathbf{H}_P^A = PA \\times m_1\\mathbf{v}_A - J_A\\omega\\mathbf{k} = -18mr^2\\omega\\mathbf{k}.$$\n\n杆质心的位置矢量为\n\n$$PC = \\frac{3\\sqrt{3}}{2}r\\mathbf{i} + \\frac{9}{2}r\\mathbf{j}.$$\n\n故杆对 $P$ 点的动量矩为\n\n$$\\mathbf{H}_P^{BD} = PC \\times m\\mathbf{v}_C + J_C\\omega_{BD}\\mathbf{k} = -\\frac{21}{4}mr^2\\omega\\mathbf{k}.$$\n\n因此\n\n$$\\mathbf{H}_P = \\mathbf{H}_P^A + \\mathbf{H}_P^{BD} = -\\frac{93}{4}mr^2\\omega\\mathbf{k}.$$\n\n取圆盘顺时针转角为广义坐标 $q$，则 $\\dot{q} = \\omega$，且 $\\mathbf{v}_A = 2r\\dot{q}\\mathbf{i}$。系统广义动量为\n\n$$p_q = \\frac{\\partial T}{\\partial \\dot{q}} = \\frac{51}{2}mr^2\\omega.$$\n\n各理想约束冲量不作虚功，作用于圆心且水平向左的冲量所对应的广义冲量为 $-2rI$。要求冲击后系统瞬时静止，故\n\n$$0 - \\frac{51}{2}mr^2\\omega = -2rI,$$\n\n解得\n\n$$I = \\frac{51}{4}mr\\omega.$$",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            12
+          ],
+          "source_answer_pages": [
+            16,
+            17,
+            18
+          ],
+          "year": "2021-2022",
+          "exam_title": "2021-2022学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2021-2022-Q5",
+          "number": 5,
+          "label": "五",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第2章 刚体的平面运动",
+            "第9章 动量原理"
+          ],
+          "topics": [
+            "刚体平面运动",
+            "瞬时平动",
+            "质心运动定理",
+            "对质心的动量矩定理",
+            "刚体平面运动动力学",
+            "约束反力与内力"
+          ],
+          "statement_md": "图示曲柄—连杆—滑块机构处于同一铅垂平面内，均质连杆 $AB$ 的质量为 $m$，长度为 $l = 5r$；$OA = 2r$，曲柄 $OA$ 和滑块 $B$ 的质量以及铰链 $O$、$A$、$B$ 和水平滑道处的摩擦均不计。已知系统在某初始条件在重力作用下运动至图示位置时，曲柄 $OA$ 角速度的大小为 $\\omega_0 = \\sqrt{\\frac{27g}{26r}}$，转向为逆时针，试求该瞬时：（1）连杆 $AB$ 的角加速度；（2）滑道对系统的约束力；（3）曲柄 $OA$ 的内力。",
+          "figures": [
+            {
+              "id": "2021-2022_q5",
+              "page": 13,
+              "caption": "题五图",
+              "bbox_norm": [
+                0.005,
+                0.2,
+                0.305,
+                0.415
+              ],
+              "path": "assets/figures/2021-2022_q5.png"
+            }
+          ],
+          "answer_summary_md": "连杆 $AB$ 的角加速度为 $\\alpha_{AB} = \\frac{9g}{13r}$，方向为逆时针。\n\n滑道对系统的约束力为 $N = \\frac{6}{13}mg$，方向竖直向上。\n\n曲柄 $OA$ 的内力为 $F = \\frac{1}{2}mg$，为拉力。",
+          "solution_md": "取水平向右为 $x$ 轴正向、竖直向上为 $y$ 轴正向，角加速度以逆时针为正。由图可知，$A$、$B$ 两点的水平距离为 $3r$，竖直距离为 $4r$。\n\n图示瞬时，$A$、$B$ 两点速度均为水平，故连杆作瞬时平动，$\\omega_{AB} = 0$。设曲柄角加速度为 $\\alpha_{OA}$，则 $a_{Ax} = -2r\\alpha_{OA}$，$a_{Ay} = -2r\\omega_0^2$。\n\n由刚体加速度关系，$a_{By} = a_{Ay} + 3r\\alpha_{AB} = 0$，故\n\n$$\\alpha_{AB} = \\frac{2}{3}\\omega_0^2 = \\frac{9g}{13r},$$\n\n方向为逆时针。\n\n曲柄质量不计且仅两端受力，为二力杆，故其对连杆 $A$ 端的作用力沿竖直方向。滑块质量及摩擦不计，故连杆 $B$ 端所受作用力也沿竖直方向。\n\n设连杆质心为 $C$。由于 $C$ 为 $AB$ 中点，$a_{Cy} = a_{Ay} + \\frac{3r}{2}\\alpha_{AB} = -r\\omega_0^2 = -\\frac{27}{26}g$。\n\n设连杆在 $A$、$B$ 端所受竖直力分别为 $Y_A$、$Y_B$，均以向上为正。由质心运动定理，\n\n$$Y_A + Y_B - mg = ma_{Cy}, \\quad Y_A + Y_B = -\\frac{mg}{26}.$$\n\n连杆对质心的转动惯量为 $I_C = \\frac{ml^2}{12} = \\frac{25}{12}mr^2$。由对质心的动量矩定理，\n\n$$\\frac{3r}{2}(Y_B - Y_A) = I_C\\alpha_{AB}, \\quad Y_B - Y_A = \\frac{25}{26}mg.$$\n\n联立得 $Y_A = -\\frac{1}{2}mg$，$Y_B = \\frac{6}{13}mg$。因此滑道约束力为 $N = Y_B = \\frac{6}{13}mg$，竖直向上；曲柄受到连杆在 $A$ 端向上的作用力，故曲柄受拉，其内力为 $F = \\frac{1}{2}mg$。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            12,
+            13
+          ],
+          "source_answer_pages": [
+            18,
+            19
+          ],
+          "year": "2021-2022",
+          "exam_title": "2021-2022学年第一学期期末考试试卷"
+        }
+      ]
+    },
+    {
+      "year": "2020-2021",
+      "title": "2020-2021学年第一学期期末考试试卷",
+      "term": "第一学期期末考试",
+      "source_question_pages": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "source_answer_pages": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "questions": [
+        {
+          "id": "2020-2021-Q1",
+          "number": 1,
+          "label": "一",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第2章 刚体的平面运动",
+          "chapters": [
+            "第2章 刚体的平面运动"
+          ],
+          "topics": [
+            "刚体平面运动",
+            "纯滚动",
+            "速度分析",
+            "加速度分析",
+            "定长杆约束"
+          ],
+          "statement_md": "在处于铅垂面内的图示机构中，滑块 $A$ 以匀速度 $\\vec{v}$ 沿铅垂滑道向上运动，通过长度为 $l = 3r$ 的连杆 $AB$ 带动半径为 $r$ 的圆盘 $C$ 在半径为 $R = 2r$ 的固定圆弧轨道上作纯滚动（$A$、$B$ 为圆柱铰链）。图示瞬时：连杆 $AB$ 与水平线间夹角为 $30^\\circ$，$B$、$C$、$O$ 三点处于同一铅垂直线上，试求该瞬时圆盘的角速度和角加速度。",
+          "figures": [
+            {
+              "id": "2020-2021_q1",
+              "page": 20,
+              "caption": "题一图",
+              "bbox_norm": [
+                0.1,
+                0.215,
+                0.49,
+                0.455
+              ],
+              "path": "assets/figures/2020-2021_q1.png"
+            }
+          ],
+          "answer_summary_md": "取逆时针为正，圆盘的角速度和角加速度分别为\n\n$$\\omega_C = -\\frac{v}{2\\sqrt{3}\\,r}, \\qquad \\alpha_C = \\frac{7v^2}{18\\sqrt{3}\\,r^2}.$$\n\n即圆盘角速度为 $\\frac{v}{2\\sqrt{3}\\,r}$，方向为顺时针；角加速度为 $\\frac{7v^2}{18\\sqrt{3}\\,r^2}$，方向为逆时针。",
+          "solution_md": "取水平向右为 $x$ 轴正向、竖直向上为 $y$ 轴正向，并设圆心瞬时速度为 $\\vec{v}_C = u\\vec{i}$。\n\n圆盘与固定圆弧纯滚动，接触点速度为零，故 $\\omega_C = -u/r$。由于 $B$ 位于圆盘最高点，其速度为 $\\vec{v}_B = 2u\\vec{i}$。\n\n连杆 $AB$ 的长度不变，因此 $(\\vec{v}_B - \\vec{v}_A) \\cdot \\vec{e}_{AB} = 0$，即\n\n$$2u\\cos 30^\\circ - v\\sin 30^\\circ = 0,$$\n\n解得 $u = \\frac{v}{2\\sqrt{3}}$，从而\n\n$$\\omega_C = -\\frac{v}{2\\sqrt{3}\\,r}.$$\n\n圆心 $C$ 沿半径为 $R + r = 3r$ 的圆周运动。设其切向加速度的水平分量为 $a$，则\n\n$$\\vec{a}_C = a\\vec{i} - \\frac{u^2}{3r}\\vec{j}, \\qquad \\alpha_C = -\\frac{a}{r}.$$\n\n对圆盘上的点 $B$ 应用刚体加速度公式，得\n\n$$\\vec{a}_B = 2a\\vec{i} - \\left(\\frac{u^2}{3r} + \\omega_C^2 r\\right)\\vec{j} = 2a\\vec{i} - \\frac{4u^2}{3r}\\vec{j}.$$\n\n连杆两端的相对速度大小为 $|\\vec{v}_B - \\vec{v}_A| = 2v/\\sqrt{3}$。由定长杆加速度约束\n\n$$\\vec{a}_B \\cdot \\vec{e}_{AB} = -\\frac{|\\vec{v}_B - \\vec{v}_A|^2}{l},$$\n\n代入 $l = 3r$、$u^2 = v^2/12$，有\n\n$$2a\\cos 30^\\circ - \\frac{4u^2}{3r}\\sin 30^\\circ = -\\frac{4v^2}{9r},$$\n\n解得 $a = -\\frac{7v^2}{18\\sqrt{3}\\,r}$。故\n\n$$\\alpha_C = -\\frac{a}{r} = \\frac{7v^2}{18\\sqrt{3}\\,r^2},$$\n\n方向为逆时针。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            20
+          ],
+          "source_answer_pages": [
+            25
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2020-2021-Q2",
+          "number": 2,
+          "label": "二",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第3章 复合运动",
+          "chapters": [
+            "第3章 复合运动",
+            "第1章 运动学基础"
+          ],
+          "topics": [
+            "点的复合运动",
+            "速度合成定理",
+            "加速度合成定理",
+            "科氏加速度",
+            "定轴转动"
+          ],
+          "statement_md": "在处于铅垂面内的图示机构中，绕定轴 $O_1$ 转动的半圆环杆 $O_1A$ 的半径为 $R = 2r$，与绕定轴 $O_2$ 转动的半径为 $r$ 的圆盘 $B$ 相切，在图示位置，圆盘中心点 $B$ 与半圆环杆 $O_1A$ 的圆心 $D$ 的连线处于铅垂位置，$O_1$、$D$、$A$ 三点连线为水平直线，半圆环杆 $O_1A$ 的角速度和角加速度的大小分别为 $\\omega_0$ 和 $\\alpha_0$，转向均为顺时针。试用点的复合运动求该瞬时圆盘 $B$ 的角速度和角加速度。",
+          "figures": [
+            {
+              "id": "2020-2021_q2",
+              "page": 21,
+              "caption": "题二图",
+              "bbox_norm": [
+                0.0,
+                0.065,
+                0.32,
+                0.29
+              ],
+              "path": "assets/figures/2020-2021_q2.png"
+            }
+          ],
+          "answer_summary_md": "圆盘 $B$ 的角速度和角加速度均为顺时针，大小分别为\n\n$$\\omega_B = 2\\omega_0, \\qquad \\alpha_B = 2\\alpha_0.$$",
+          "solution_md": "取逆时针为正，建立随半圆环杆转动的动坐标系。此时 $\\boldsymbol{\\omega}_e = -\\omega_0\\boldsymbol{k}$，$\\boldsymbol{\\alpha}_e = -\\alpha_0\\boldsymbol{k}$，且\n\n$$O_1B = -2r\\boldsymbol{i} + 3r\\boldsymbol{j}.$$\n\n点 $B$ 的牵连速度为\n\n$$\\boldsymbol{v}_e = \\boldsymbol{\\omega}_e \\times O_1B = 3r\\omega_0\\boldsymbol{i} + 2r\\omega_0\\boldsymbol{j}.$$\n\n在动坐标系中，由于两圆始终相切，点 $B$ 相对点 $D$ 的轨迹半径为 $R + r = 3r$，故该瞬时相对速度沿水平方向。又因点 $B$ 绕固定点 $O_2$ 转动，其绝对速度为铅垂方向。由 $\\boldsymbol{v}_B = \\boldsymbol{v}_e + \\boldsymbol{v}_r$ 得\n\n$$\\boldsymbol{v}_r = -3r\\omega_0\\boldsymbol{i}, \\qquad \\boldsymbol{v}_B = 2r\\omega_0\\boldsymbol{j}.$$\n\n设圆盘角速度以逆时针为正，则 $\\boldsymbol{v}_B = -r\\omega_B\\boldsymbol{j}$，所以\n\n$$\\omega_B = -2\\omega_0,$$\n\n即圆盘角速度大小为 $2\\omega_0$，方向为顺时针。\n\n点 $B$ 的牵连加速度为\n\n$$\\boldsymbol{a}_e = (3r\\alpha_0 + 2r\\omega_0^2)\\boldsymbol{i} + (2r\\alpha_0 - 3r\\omega_0^2)\\boldsymbol{j}.$$\n\n相对加速度的法向分量为 $3r\\omega_0^2$，方向指向 $D$；科氏加速度为\n\n$$\\boldsymbol{a}_c = 2\\boldsymbol{\\omega}_e \\times \\boldsymbol{v}_r = 6r\\omega_0^2\\boldsymbol{j}.$$\n\n由复合运动加速度公式可得点 $B$ 的铅垂加速度分量为\n\n$$a_{By} = 2r\\alpha_0 - 3r\\omega_0^2 - 3r\\omega_0^2 + 6r\\omega_0^2 = 2r\\alpha_0.$$\n\n设圆盘角加速度以逆时针为正。因 $\\overrightarrow{O_2B} = -r\\boldsymbol{i}$，故 $a_{By} = -r\\alpha_B$。于是\n\n$$\\alpha_B = -2\\alpha_0,$$\n\n即圆盘角加速度大小为 $2\\alpha_0$，方向为顺时针。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            20,
+            21
+          ],
+          "source_answer_pages": [
+            25,
+            26
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2020-2021-Q3",
+          "number": 3,
+          "label": "三",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第6章 力系的平衡",
+          "chapters": [
+            "第6章 力系的平衡",
+            "第5章 力系的简化"
+          ],
+          "topics": [
+            "平面物系平衡",
+            "三角形分布载荷简化",
+            "二力杆",
+            "支座约束力",
+            "杆件内力"
+          ],
+          "statement_md": "平面结构由四根杆组成，$A$、$B$、$G$ 处为圆柱铰链相连，$D$ 处为光滑面接触，几何尺寸和所受载荷如图所示，其中集中力 $\\vec{F}$ 垂直于杆 $AD$ 作用于其 $D$ 端，已知 $F = 5qa/2$，$M = qa^2$，若不计各构件自重和各接触处摩擦，试用力系平衡法求固定铰支座 $A$、链杆 $E$ 对结构的约束力及杆 $AB$ 的内力。",
+          "figures": [
+            {
+              "id": "2020-2021_q3",
+              "page": 21,
+              "caption": "题三图",
+              "bbox_norm": [
+                0.0,
+                0.63,
+                0.38,
+                0.91
+              ],
+              "path": "assets/figures/2020-2021_q3.png"
+            }
+          ],
+          "answer_summary_md": "固定铰支座 $A$ 的约束力为 $A_x = 2qa$，水平向左；$A_y = 2qa$，竖直向下。\n\n链杆 $E$ 对结构的约束力为 $R_E = 5qa$，竖直向上。\n\n杆 $AB$ 的内力为 $N_{AB} = \\frac{17}{3}qa$，为压力。",
+          "solution_md": "取 $A$ 为原点，水平向右、竖直向上为正。由图得 $B(0, 4a)$、$D(3a, 4a)$、$E(3a, 0)$、$G(3a/2, 2a)$。杆 $AD$ 的水平、竖直投影之比为 $3:4$，故 $F_x = \\frac{4}{5}F = 2qa$，$F_y = -\\frac{3}{5}F = -\\frac{3}{2}qa$。\n\n三角形分布载荷的合力为 $Q = \\frac{1}{2}q \\cdot 3a = \\frac{3}{2}qa$，作用线距 $B$ 的水平距离为 $a$。图示力偶 $M$ 为顺时针。\n\n对整体取 $A$ 点矩，由 $\\sum M_A = 0$ 得\n\n$$3aR_E - Qa - \\frac{3}{2}qa \\cdot 3a - 2qa \\cdot 4a - M = 0,$$\n\n解得 $R_E = 5qa$。再由 $\\sum F_x = 0$、$\\sum F_y = 0$，得 $A_x = -2qa$、$A_y = -2qa$，即分别向左、向下。\n\n杆 $AB$ 为二力杆，其内力沿竖直方向。$D$ 处为光滑接触，接触力垂直于水平杆 $BC$，故沿竖直方向。取杆 $BC$，设 $D$ 处所受接触力 $R_D$ 向上，由 $\\sum M_B = 0$ 得 $3aR_D - Qa - M = 0$，解得 $R_D = \\frac{5}{6}qa$。\n\n对杆 $BC$ 列竖直方向平衡方程，得 $B_y^{(BC)} = Q - R_D = \\frac{2}{3}qa$，方向向上；其 $B$ 端水平力为零。结合 $AB$ 为二力杆及 $B$ 铰的平衡，杆 $BE$ 在 $B$ 端的水平力也为零。\n\n取杆 $BE$，对 $G$ 点取矩，得 $-\\frac{3a}{2}B_y^{(BE)} + \\frac{3a}{2}R_E = 0$，故 $B_y^{(BE)} = 5qa$，方向向上。\n\n由 $B$ 铰的竖直方向平衡，杆 $AB$ 对 $B$ 铰的作用力向上，大小为 $N_{AB} = B_y^{(BC)} + B_y^{(BE)} = \\frac{17}{3}qa$，故杆 $AB$ 受压。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            21
+          ],
+          "source_answer_pages": [
+            26,
+            27
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2020-2021-Q4",
+          "number": 4,
+          "label": "四",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第11章 虚位移原理",
+          "chapters": [
+            "第11章 虚位移原理"
+          ],
+          "topics": [
+            "虚位移原理",
+            "多自由度系统平衡",
+            "弹性力虚功",
+            "均布载荷虚功",
+            "虚位移关系"
+          ],
+          "statement_md": "在图示平面机构中，$OA = 2l$，$BC = BD = l$，套筒上 $C$ 铰链与固支铰支座 $O$ 之间用刚度系数为 $k$ 的弹簧相连。已知杆 $BD$ 上作用有集度为 $q$ 的均布载荷，若在杆 $BC$ 上施加一力偶矩为 $M$ 的力偶，使得系统在 $\\theta = 60^\\circ$，且 $BC \\perp BD$、$OD \\perp BD$ 时平衡，试用虚位移原理计算此时力偶 $M$ 的取值和弹簧的变形量 $\\lambda$（不计各构件自重及各接触处摩擦）。",
+          "figures": [
+            {
+              "id": "2020-2021_q4",
+              "page": 22,
+              "caption": "题四图",
+              "bbox_norm": [
+                0.075,
+                0.385,
+                0.43,
+                0.615
+              ],
+              "path": "assets/figures/2020-2021_q4.png"
+            }
+          ],
+          "answer_summary_md": "弹簧的变形量为 $\\lambda = \\frac{ql}{k}$，弹簧受压。\n\n所需力偶矩为 $M = \\frac{\\sqrt{3}}{2}ql^2$，方向与图示方向一致。",
+          "solution_md": "设杆 $BD$、$BC$ 的逆时针转角分别为 $\\delta\\varphi$、$\\delta\\alpha$，并令 $r = OC$。在所示位置，$BD$ 竖直、$BC$ 水平，且 $\\theta = 60^\\circ$。\n\n点 $C$ 的虚位移可由杆系运动表示为 $\\delta\\boldsymbol{r}_C = (-l\\delta\\varphi, -l\\delta\\alpha)$。将其投影到 $OC$ 方向，得弹簧长度的虚变形\n\n$$\\delta r = -l\\cos 60^\\circ\\delta\\varphi - l\\sin 60^\\circ\\delta\\alpha = -\\frac{l}{2}\\delta\\varphi - \\frac{\\sqrt{3}\\,l}{2}\\delta\\alpha.$$\n\n杆 $BD$ 上均布载荷的合力为 $ql$，作用于杆的中点，其虚功为 $\\frac{ql^2}{2}\\delta\\varphi$。弹簧受压，作用于点 $C$ 的力沿 $OC$ 向外，大小为 $k\\lambda$。\n\n由虚位移原理得\n\n$$M\\delta\\alpha + \\frac{ql^2}{2}\\delta\\varphi + k\\lambda\\delta r = 0.$$\n\n代入 $\\delta r$，整理为\n\n$$\\left(\\frac{ql^2}{2} - \\frac{k\\lambda l}{2}\\right)\\delta\\varphi + \\left(M - \\frac{\\sqrt{3}k\\lambda l}{2}\\right)\\delta\\alpha = 0.$$\n\n由于 $\\delta\\varphi$ 与 $\\delta\\alpha$ 相互独立，故 $\\lambda = \\frac{ql}{k}$，且\n\n$$M = \\frac{\\sqrt{3}}{2}k\\lambda l = \\frac{\\sqrt{3}}{2}ql^2.$$",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            22
+          ],
+          "source_answer_pages": [
+            27,
+            28
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2020-2021-Q5-BC",
+          "number": 5,
+          "label": "五（理论力学B/C）",
+          "score": null,
+          "track": "理论力学B/C",
+          "primary_chapter": "第8章 动能定理",
+          "chapters": [
+            "第8章 动能定理",
+            "第9章 动量原理"
+          ],
+          "topics": [
+            "机械能守恒",
+            "刚体平面运动动能",
+            "弹性势能",
+            "系统动量",
+            "对固定点的动量矩",
+            "纯滚动"
+          ],
+          "statement_md": "（理论力学 B/C 做此题）在处于铅垂平面内的图示系统中，质量为 $m$、长度为 $l = 2r$ 的均质细直杆 $AB$ 与质量为 $3m$、半径为 $r$ 的均质细圆环沿径向焊接，刚度系数为 $k = \\frac{8\\sqrt{3}mg}{\\pi r}$、原长为 $l_0 = r$ 的弹簧，一端固定于点 $O$，另一端与杆 $AB$ 的 $A$ 端相连。细圆环可沿倾角为 $60^\\circ$ 的固定斜面作纯滚动，由图示位置（杆 $AB$ 处于水平，细圆环与固定墙面的点 $O$ 接触）无初速释放，试求当细圆环逆时针转过 $90^\\circ$ 即将与斜面碰撞前瞬时：（1）细圆环的角速度；（2）系统的动量及其对点 $O$ 的动量矩（可用细圆环的角速度表示）。",
+          "figures": [
+            {
+              "id": "2020-2021_q5_bc",
+              "page": 23,
+              "caption": "题五图（理论力学 B/C 题）",
+              "bbox_norm": [
+                0.01,
+                0.14,
+                0.37,
+                0.432
+              ],
+              "path": "assets/figures/2020-2021_q5_bc.png"
+            }
+          ],
+          "answer_summary_md": "取水平向右为 $x$ 轴正向，竖直向上为 $y$ 轴正向，逆时针动量矩为正。碰撞前瞬时：\n\n（1）细圆环的角速度为 $\\omega = \\sqrt{\\frac{3g}{11r}}$，方向逆时针。\n\n（2）系统的动量为 $\\vec{P} = -mr\\omega\\vec{i} - 2\\sqrt{3}mr\\omega\\vec{j}$；系统对固定点 $O$ 的动量矩为\n\n$$H_O = mr^2\\omega\\left(\\frac{23}{6} + \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{3}\\pi}{4}\\right),$$\n\n方向垂直纸面向外。",
+          "solution_md": "设杆的质心为 $G$，沿斜面向上的单位向量为 $\\vec{t} = \\frac{1}{2}\\vec{i} + \\frac{\\sqrt{3}}{2}\\vec{j}$。圆环逆时针转过 $\\frac{\\pi}{2}$，纯滚动使圆心 $A$ 沿斜面下降 $s = \\frac{\\pi r}{2}$，故末位置 $\\overrightarrow{OA} = -(r + s)\\vec{t}$，弹簧伸长量为 $s$。\n\n末位置杆竖直向下，$AG = -r\\vec{j}$。由纯滚动及刚体速度关系，$\\vec{v}_A = -r\\omega\\vec{t}$，$\\vec{v}_G = \\vec{v}_A + \\omega\\vec{k} \\times AG = \\frac{1}{2}r\\omega\\vec{i} - \\frac{\\sqrt{3}}{2}r\\omega\\vec{j}$。\n\n圆环和杆的质心转动惯量分别为 $J_A = 3mr^2$、$J_G = \\frac{1}{12}m(2r)^2 = \\frac{1}{3}mr^2$。系统末动能为\n\n$$T = \\frac{1}{2}(3m)v_A^2 + \\frac{1}{2}(3mr^2)\\omega^2 + \\frac{1}{2}mv_G^2 + \\frac{1}{2}\\left(\\frac{1}{3}mr^2\\right)\\omega^2 = \\frac{11}{3}mr^2\\omega^2.$$\n\n系统重力势能减少量为 $4mgs\\sin 60^\\circ + mgr = \\sqrt{3}\\pi mgr + mgr$；弹簧势能增加量为 $\\frac{1}{2}ks^2 = \\sqrt{3}\\pi mgr$。由机械能守恒，$\\frac{11}{3}mr^2\\omega^2 = mgr$，得 $\\omega = \\sqrt{\\frac{3g}{11r}}$。\n\n系统动量为 $\\vec{P} = 3m\\vec{v}_A + m\\vec{v}_G = -mr\\omega\\vec{i} - 2\\sqrt{3}mr\\omega\\vec{j}$。\n\n记 $L = r + s$，则 $OG = -L\\vec{t} - r\\vec{j}$。圆环质心速度与 $OA$ 平行，其平移动量对 $O$ 的矩为零，故\n\n$$H_O = 3mr^2\\omega + \\frac{1}{3}mr^2\\omega + \\left(\\frac{\\sqrt{3}}{2}mLr + \\frac{1}{2}mr^2\\right)\\omega = mr^2\\omega\\left(\\frac{23}{6} + \\frac{\\sqrt{3}}{2} + \\frac{\\sqrt{3}\\pi}{4}\\right).$$",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            22,
+            23
+          ],
+          "source_answer_pages": [
+            28
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2020-2021-Q5-A",
+          "number": 5,
+          "label": "五（理论力学A）",
+          "score": null,
+          "track": "理论力学A",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第9章 动量原理",
+            "第8章 动能定理",
+            "第12章 动力学普遍方程和第二类拉格朗日方程"
+          ],
+          "topics": [
+            "系统动能",
+            "对固定点的动量矩",
+            "冲量与碰撞",
+            "广义动量定理",
+            "刚体平面运动"
+          ],
+          "statement_md": "（理论力学 A 做此题）在处于铅垂平面内的图示系统中，均质圆盘 $A$ 的质量为 $m_1 = 2m$，半径为 $r$；均质杆 $BD$ 的质量为 $m$，长度为 $l = 5r$；可沿水平滑道滑动的滑块 $D$ 的质量不计。已知在图示位置圆盘绕定轴 $O$ 转动的角速度为 $\\omega_0$（逆时针），试求该位置：（1）系统的动能；（2）系统对点 $O$ 的动量矩；（3）若在滑块 $D$ 上过铰链 $D$ 作用一水平向右的冲量 $\\vec{I}$，使系统变成瞬时静止，则该冲量的大小为多少？",
+          "figures": [
+            {
+              "id": "2020-2021_q5_a",
+              "page": 23,
+              "caption": "题五图（理论力学 A）",
+              "bbox_norm": [
+                0.013,
+                0.55,
+                0.44,
+                0.735
+              ],
+              "path": "assets/figures/2020-2021_q5_a.png"
+            }
+          ],
+          "answer_summary_md": "（1）系统的动能为 $T = \\frac{61}{24}mr^2\\omega_0^2$。\n\n（2）系统对点 $O$ 的动量矩为 $H_O = \\frac{29}{6}mr^2\\omega_0$，方向垂直纸面向外。\n\n（3）所需水平向右的冲量大小为 $I = \\frac{61}{18}mr\\omega_0$。",
+          "solution_md": "以 $O$ 为原点，水平向右、竖直向上分别为坐标轴正向。由图可知 $B = (2r, 0)$，$D = (6r, -3r)$，杆质心 $C = \\left(4r, -\\frac{3}{2}r\\right)$。\n\n圆盘上 $B$ 点速度为 $\\vec{v}_B = 2r\\omega_0\\vec{j}$。设杆的角速度为 $\\omega_{BD}$，由 $\\vec{v}_D = \\vec{v}_B + \\omega_{BD}\\vec{k} \\times BD$ 且 $v_{Dy} = 0$，得 $\\omega_{BD} = -\\frac{1}{2}\\omega_0$，$\\vec{v}_D = -\\frac{3}{2}r\\omega_0\\vec{i}$。\n\n杆质心速度为 $\\vec{v}_C = \\frac{1}{2}(\\vec{v}_B + \\vec{v}_D) = -\\frac{3}{4}r\\omega_0\\vec{i} + r\\omega_0\\vec{j}$。圆盘对 $O$ 的转动惯量为 $J_O = \\frac{1}{2}(2m)r^2 + 2mr^2 = 3mr^2$，杆的质心转动惯量为 $J_C = \\frac{1}{12}m(5r)^2 = \\frac{25}{12}mr^2$。\n\n系统动能为\n\n$$T = \\frac{1}{2}J_O\\omega_0^2 + \\frac{1}{2}mv_C^2 + \\frac{1}{2}J_C\\omega_{BD}^2 = \\frac{3}{2}mr^2\\omega_0^2 + \\frac{25}{32}mr^2\\omega_0^2 + \\frac{25}{96}mr^2\\omega_0^2 = \\frac{61}{24}mr^2\\omega_0^2.$$\n\n系统对 $O$ 的动量矩为\n\n$$H_O = J_O\\omega_0 + J_C\\omega_{BD} + m(x_C v_{Cy} - y_C v_{Cx}) = \\left(3 - \\frac{25}{24} + \\frac{23}{8}\\right)mr^2\\omega_0 = \\frac{29}{6}mr^2\\omega_0.$$\n\n取圆盘逆时针转角 $\\theta$ 为广义坐标，则该位置 $\\frac{\\partial x_D}{\\partial \\theta} = -\\frac{3}{2}r$，初始广义动量为 $\\frac{\\partial T}{\\partial \\dot{\\theta}} = \\frac{61}{12}mr^2\\omega_0$。\n\n约束冲量的广义冲量为零，由广义动量定理，$0 - \\frac{61}{12}mr^2\\omega_0 = -\\frac{3}{2}rI$，故 $I = \\frac{61}{18}mr\\omega_0$。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            23
+          ],
+          "source_answer_pages": [
+            28,
+            29
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2020-2021-Q6",
+          "number": 6,
+          "label": "六",
+          "score": null,
+          "track": "通用",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第9章 动量原理",
+            "第10章 达朗贝尔原理",
+            "第2章 刚体的平面运动"
+          ],
+          "topics": [
+            "刚体平面运动微分方程",
+            "质心运动定理",
+            "动量矩定理",
+            "加速度瞬心",
+            "瞬时动力学",
+            "约束力求解"
+          ],
+          "statement_md": "均质细直杆 $BE$ 的质量为 $m$、长度为 $l$；均质等边三角板的质量为 $3m$，边长为 $l$，对过其质心 $C$ 垂直于板面轴的回转半径为 $\\rho_C = \\frac{\\sqrt{3}}{6}l$；杆 $BE$ 与板焊接，由两根不计质量的细直杆 $O_1A$ 和 $O_2B$ 悬挂于铅垂面内，如图所示。系统于图示位置无初速释放，试求释放瞬时三角板的角加速度和两根直杆 $O_1A$ 与 $O_2B$ 的内力。",
+          "figures": [
+            {
+              "id": "2020-2021_q6",
+              "page": 24,
+              "caption": "题六图",
+              "bbox_norm": [
+                0.095,
+                0.252,
+                0.435,
+                0.515
+              ],
+              "path": "assets/figures/2020-2021_q6.png"
+            }
+          ],
+          "answer_summary_md": "三角板的角加速度为 $\\alpha = \\frac{12\\sqrt{3}g}{19l}$，方向为顺时针。\n\n杆 $O_1A$ 的内力为 $N_1 = \\frac{40}{19}mg$，受拉；杆 $O_2B$ 的内力为 $N_2 = \\frac{6\\sqrt{3}}{19}mg$，受压。",
+          "solution_md": "取向右、向上为坐标正方向，角加速度以逆时针为正。释放瞬时系统速度为零，由悬杆约束得 $a_{Ay} = 0$、$a_{Bx} = 0$。\n\n设 $P$ 为过 $A$ 的水平线与过 $B$ 的铅垂线的交点，则 $AP = \\frac{\\sqrt{3}}{2}l$、$BP = \\frac{1}{2}l$。由刚体加速度关系可知 $a_P = 0$，故释放瞬时可对 $P$ 列转动方程。\n\n三角板质心满足 $PC = \\frac{\\sqrt{3}}{6}l$，杆 $BE$ 的质心到 $P$ 的距离为 $l$，因此组合体对 $P$ 的转动惯量为\n\n$$I_P = 3m\\left[\\left(\\frac{\\sqrt{3}}{6}l\\right)^2 + \\left(\\frac{\\sqrt{3}}{6}l\\right)^2\\right] + \\frac{1}{12}ml^2 + ml^2 = \\frac{19}{12}ml^2.$$\n\n两悬杆的作用力均通过 $P$，由重力矩得 $-3mg\\frac{\\sqrt{3}}{6}l - mg\\frac{\\sqrt{3}}{2}l = I_P\\alpha$，解得 $\\alpha = -\\frac{12\\sqrt{3}g}{19l}$，即顺时针。\n\n组合体质心 $G$ 相对 $P$ 的位置为 $x_G = \\frac{\\sqrt{3}}{4}l$、$y_G = -\\frac{1}{8}l$，故 $a_{Gx} = \\frac{1}{8}\\alpha l$、$a_{Gy} = \\frac{\\sqrt{3}}{4}\\alpha l$。\n\n设两杆内力均以受拉为正，对组合体列平动方程：$N_1 - 4mg = 4ma_{Gy}$，$N_2 = 4ma_{Gx}$。代入得 $N_1 = \\frac{40}{19}mg$、$N_2 = -\\frac{6\\sqrt{3}}{19}mg$，故杆 $O_1A$ 受拉，杆 $O_2B$ 受压。",
+          "answer_figures": [],
+          "exam_points_note": null,
+          "source_question_pages": [
+            24
+          ],
+          "source_answer_pages": [
+            29
+          ],
+          "year": "2020-2021",
+          "exam_title": "2020-2021学年第一学期期末考试试卷"
+        }
+      ]
+    },
+    {
+      "year": "2018-2019",
+      "title": "2018-2019学年第一学期期末考试试卷",
+      "term": "第一学期期末考试",
+      "source_question_pages": [
+        30,
+        31,
+        32
+      ],
+      "source_answer_pages": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "questions": [
+        {
+          "id": "2018-2019-Q1",
+          "number": 1,
+          "label": "一",
+          "score": 15,
+          "track": "通用",
+          "primary_chapter": "第2章 刚体的平面运动",
+          "chapters": [
+            "第2章 刚体的平面运动",
+            "第1章 运动学基础"
+          ],
+          "topics": [
+            "平面四连杆机构",
+            "速度瞬心法",
+            "基点法求加速度",
+            "刚体平面运动角速度与角加速度"
+          ],
+          "statement_md": "一、（15 分）在图示平面四连杆机构中，杆 $OA$ 以匀角速度 $\\omega$ 绕定轴 $O$ 作逆时针转动，已知 $OA=r$，$AB=2r$，$BD=\\frac{2\\sqrt{3}}{3}r$，试求图示位置：\n\n（1）杆 $AB$、杆 $BD$ 的角速度；（2）杆 $AB$、杆 $BD$ 的角加速度。",
+          "figures": [
+            {
+              "id": "2018-2019_q1",
+              "page": 30,
+              "caption": "题一图",
+              "bbox_norm": [
+                0.6,
+                0.25,
+                0.99,
+                0.41
+              ],
+              "path": "assets/figures/2018-2019_q1.png"
+            }
+          ],
+          "answer_summary_md": "（1）$\\omega_{AB} = \\frac{\\omega}{4}$，$\\omega_{BD} = \\frac{3}{4}\\omega$；（2）$\\alpha_{BD} = \\frac{3\\sqrt{3}}{16}\\omega^2$，$\\alpha_{AB} = \\frac{5\\sqrt{3}}{8}\\omega^2$",
+          "solution_md": "（1）$A$、$B$ 点速度方向如图\n\n$$v_A = \\omega \\cdot r \\quad (\\text{瞬心为 } P)$$\n\n$$\\omega_{AB} = \\frac{v_A}{4r} = \\frac{\\omega}{4}$$\n\n$$v_B = \\omega_{AB} \\cdot 2\\sqrt{3}r$$\n\n$$\\omega_{BD} = \\frac{v_B}{\\frac{2\\sqrt{3}}{3}r} = \\frac{3}{4}\\omega$$\n\n（2）以 $A$ 为基点，研究 $B$ 的运动\n\n$$\\vec{a}_B^n + \\vec{a}_B^t = \\vec{a}_A^n + \\vec{a}_{AB}^n + \\vec{a}_{AB}^t$$\n\n| 项目 | $a_B^n$ | $a_B^t$ | $a_A^n$ | $a_{AB}^n$ | $a_{AB}^t$ |\n|---|---|---|---|---|---|\n| 大小 | $\\omega_{BD}^2 \\frac{2\\sqrt{3}}{3}r$ | $\\alpha_{BD} \\frac{2\\sqrt{3}}{3}r$? | $\\omega^2 r$ | $\\omega_{AB}^2 \\cdot 2r$ | $\\alpha_{AB} \\cdot 2r$? |\n| 方向 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ |\n\n$x$ 方向：\n\n$$a_B^t = a_A^n \\cdot \\sin 30^\\circ - a_{AB}^n = \\frac{3}{8}\\omega^2 r$$\n\n$y$ 方向：\n\n$$a_B^n = -a_{AB}^t - a_A^n \\cdot \\cos 30^\\circ$$\n\n$$a_{AB}^t = -a_B^n - a_A^n \\cos 30^\\circ = -\\frac{3\\sqrt{3}}{4}\\omega^2 r - \\frac{\\sqrt{3}}{2}\\omega^2 r = -\\frac{5\\sqrt{3}}{4}\\omega^2 r$$\n\n> 注：原卷上式首项符号误印为 $-a_B^t$，且代入数值时将 $a_B^n = \\omega_{BD}^2 \\cdot \\frac{2\\sqrt{3}}{3}r = \\frac{3\\sqrt{3}}{8}\\omega^2 r$ 误写为 $\\frac{3\\sqrt{3}}{4}\\omega^2 r$。\n\n$$\\alpha_{BD} = \\frac{3\\sqrt{3}}{16}\\omega^2, \\qquad \\alpha_{AB} = \\frac{5\\sqrt{3}}{8}\\omega^2$$",
+          "answer_figures": [
+            {
+              "id": "2018-2019_a1_1",
+              "page": 33,
+              "caption": "题一速度与瞬心分析图",
+              "bbox_norm": [
+                0.045,
+                0.142,
+                0.375,
+                0.352
+              ],
+              "path": "assets/figures/2018-2019_a1_1.png"
+            },
+            {
+              "id": "2018-2019_a1_2",
+              "page": 33,
+              "caption": "题一加速度矢量图与坐标系",
+              "bbox_norm": [
+                0.018,
+                0.545,
+                0.435,
+                0.715
+              ],
+              "path": "assets/figures/2018-2019_a1_2.png"
+            }
+          ],
+          "exam_points_note": "速度、加速度合成定理",
+          "source_question_pages": [
+            30
+          ],
+          "source_answer_pages": [
+            33,
+            34
+          ],
+          "year": "2018-2019",
+          "exam_title": "2018-2019学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2018-2019-Q2",
+          "number": 2,
+          "label": "二",
+          "score": 20,
+          "track": "通用",
+          "primary_chapter": "第2章 刚体的平面运动",
+          "chapters": [
+            "第2章 刚体的平面运动",
+            "第3章 复合运动"
+          ],
+          "topics": [
+            "纯滚动圆盘",
+            "套筒与杆复合运动",
+            "速度瞬心法",
+            "基点法求加速度"
+          ],
+          "statement_md": "二、（20 分）半径为 $r$ 的圆盘在水平地面上以匀角速度 $\\omega_0$ 向左作纯滚动，在其盘缘处有一套筒与圆盘半径垂直焊接，杆 $BE$ 穿过套筒，并相对于套筒作平移，其 $B$ 端放置于水平地面上。图示瞬时，杆 $BE$ 与水平地面夹角为 $60^\\circ$，试求该瞬时点 $B$ 的速度和加速度。",
+          "figures": [
+            {
+              "id": "2018-2019_q2",
+              "page": 30,
+              "caption": "题二图",
+              "bbox_norm": [
+                0.665,
+                0.62,
+                0.975,
+                0.815
+              ],
+              "path": "assets/figures/2018-2019_q2.png"
+            }
+          ],
+          "answer_summary_md": "$v_B = 3\\omega_0 r$，$a_B = 2\\sqrt{3}\\omega_0^2 r$",
+          "solution_md": "圆盘瞬心为 $P$ 点\n\n杆 $BE$ 瞬心为 $Q$ 点\n\n$$v_A = \\omega_0 \\cdot \\sqrt{3}r$$\n\n$$\\omega_{BE} = \\frac{v_A}{AQ} = \\omega_0$$\n\n$$v_B = 3\\omega_0 r$$\n\n$$\\vec{a}_B = \\vec{a}_A^n + \\vec{a}_A^t + \\vec{a}_{AB}^n + \\vec{a}_{AB}^t$$\n\n| 项目 | $a_B$ | $a_A^n$ | $a_A^t$ | $a_{AB}^n$ | $a_{AB}^t$ |\n|---|---|---|---|---|---|\n| 大小 | ? | $\\omega_0^2 r$ | $0$ | $\\omega_{BE}^2 \\cdot \\sqrt{3}r$ | ? |\n| 方向 | $\\checkmark$ | $\\checkmark$ | | $\\checkmark$ | $\\checkmark$ |\n\n可解。\n\n$Y$ 方向：\n\n$$a_B \\cdot \\cos 60^\\circ = a_{BA}^n$$\n\n$$a_B = 2\\sqrt{3}\\omega_0^2 r$$",
+          "answer_figures": [
+            {
+              "id": "2018-2019_a2_1",
+              "page": 34,
+              "caption": "题二速度瞬心分析图",
+              "bbox_norm": [
+                0.075,
+                0.292,
+                0.37,
+                0.463
+              ],
+              "path": "assets/figures/2018-2019_a2_1.png"
+            },
+            {
+              "id": "2018-2019_a2_2",
+              "page": 34,
+              "caption": "题二加速度矢量图与坐标系",
+              "bbox_norm": [
+                0.065,
+                0.73,
+                0.375,
+                0.83
+              ],
+              "path": "assets/figures/2018-2019_a2_2.png"
+            }
+          ],
+          "exam_points_note": "速度、加速度合成定理",
+          "source_question_pages": [
+            30
+          ],
+          "source_answer_pages": [
+            34
+          ],
+          "year": "2018-2019",
+          "exam_title": "2018-2019学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2018-2019-Q3",
+          "number": 3,
+          "label": "三",
+          "score": 15,
+          "track": "通用",
+          "primary_chapter": "第6章 力系的平衡",
+          "chapters": [
+            "第6章 力系的平衡",
+            "第5章 力系的简化"
+          ],
+          "topics": [
+            "平面物体系平衡",
+            "三角形分布载荷简化",
+            "二力杆轴力",
+            "支座约束力"
+          ],
+          "statement_md": "三、（15 分）图示系统位于同一铅垂平面内，$O$ 端铰支的 L 形直角折杆 $OAB$ 在点 $B$ 与 $H$ 端受链杆约束的 L 形直角折杆 $BDH$ 及直杆 $BC$ 铰接，系统作用了如图所示的三角形分布载荷及集中力 $\\vec{F}$ 和集中力偶 $M$，已知 $F=\\sqrt{3}qa$，$M=qa^2$，不计各构件自重及各连接处摩擦，试求杆 $BC$ 的轴力及系统在 $O$、$H$ 处受到的支座约束力。",
+          "figures": [
+            {
+              "id": "2018-2019_q3",
+              "page": 31,
+              "caption": "题三图",
+              "bbox_norm": [
+                0.535,
+                0.215,
+                0.9,
+                0.39
+              ],
+              "path": "assets/figures/2018-2019_q3.png"
+            }
+          ],
+          "answer_summary_md": "杆 $BC$ 轴力 $F_C = \\frac{2\\sqrt{3}}{3}qa$；$H$ 处约束力 $F_H = -\\frac{\\sqrt{3}}{6}qa$；$O$ 处约束力 $F_{X_O} = \\frac{\\sqrt{3}}{2}qa$，$F_{Y_O} = 0$",
+          "solution_md": "对杆 $BDEH$\n\n$$\\sum M_B(F) = 0 \\qquad M - F\\frac{\\sqrt{3}}{2}a - F_H \\cdot \\sqrt{3}a = 0$$\n\n解得：\n\n$$F_H = -\\frac{\\sqrt{3}}{6}qa$$\n\n> 注：原卷此处印刷误作 $F_H = -\\sqrt{36}\\,qa$，下文代入数值为 $-\\frac{\\sqrt{3}}{6}qa$。\n\n$$\\sum X = 0 \\qquad F_{XB} - F - F_H = 0 \\qquad F_{XB} = \\frac{5}{6}\\sqrt{3}qa$$\n\n$$\\sum Y = 0 \\qquad F_{YB} = 0$$\n\n对于杆 $OABC$\n\n$$\\sum M_O(F) = 0 \\qquad qa \\cdot \\frac{2}{3}a - F_{XB} \\cdot 2a - F_C \\cdot \\frac{\\sqrt{3}}{2}a = 0 \\qquad F_C = \\frac{2}{3}\\sqrt{3}qa$$\n\n对于整体\n\n$$\\sum X = 0 \\qquad F_{X_O} + F_C \\cdot \\frac{1}{2} - F + \\frac{\\sqrt{3}}{6}qa = 0 \\qquad F_{X_O} = \\frac{\\sqrt{3}}{2}qa$$\n\n$$\\sum Y = 0 \\qquad F_{Y_O} - qa + F_C \\cdot \\frac{\\sqrt{3}}{2} = 0 \\qquad F_{Y_O} = 0$$",
+          "answer_figures": [
+            {
+              "id": "2018-2019_a3_1",
+              "page": 35,
+              "caption": "题三受力分析图与坐标系",
+              "bbox_norm": [
+                0.01,
+                0.126,
+                0.34,
+                0.348
+              ],
+              "path": "assets/figures/2018-2019_a3_1.png"
+            }
+          ],
+          "exam_points_note": "静力学基本定理",
+          "source_question_pages": [
+            31
+          ],
+          "source_answer_pages": [
+            35
+          ],
+          "year": "2018-2019",
+          "exam_title": "2018-2019学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2018-2019-Q4",
+          "number": 4,
+          "label": "四",
+          "score": 12,
+          "track": "通用",
+          "primary_chapter": "第11章 虚位移原理",
+          "chapters": [
+            "第11章 虚位移原理",
+            "第2章 刚体的平面运动"
+          ],
+          "topics": [
+            "虚位移原理",
+            "瞬心法求虚位移关系",
+            "平面机构静力平衡"
+          ],
+          "statement_md": "四、（12 分）系统位于铅垂平面内，半径为 $r$ 的圆盘与长度为 $l=\\sqrt{3}r$ 的杆 $AB$ 在盘缘处铰接，杆的另一端铰接一可在半径为 $r$ 的固定圆形滑道内滑动的销钉 $B$，已知圆盘和杆的质量均为 $m$，不计销钉 $B$ 的质量及各铰链和接触处摩擦，若在销钉 $B$ 上施加一铅垂向下的集中力 $\\vec{F}$，使系统在图示位置（$OC$ 连线、$O_1B$ 连线均位于水平方位，$CA$ 连线与水平线夹角为 $60^\\circ$，杆 $AB$ 与水平线夹角为 $30^\\circ$）平衡，试用虚位移原理求集中力 $F$ 的大小。",
+          "figures": [
+            {
+              "id": "2018-2019_q4",
+              "page": 31,
+              "caption": "题四图",
+              "bbox_norm": [
+                0.605,
+                0.652,
+                0.9,
+                0.862
+              ],
+              "path": "assets/figures/2018-2019_q4.png"
+            }
+          ],
+          "answer_summary_md": "$F = \\frac{5}{4}mg$",
+          "solution_md": "如图所示，杆 $AB$ 瞬心为 $P$\n\n设 $C$ 的微小转角 $\\delta$\n\n则\n\n$$\\delta_w = mg\\delta_C + mg\\delta_D \\cdot \\sin 30^\\circ + F \\cdot \\delta_B = 0$$\n\n$$\\delta_C = \\delta \\cdot r, \\qquad \\delta_D = \\frac{1}{2}\\delta_C, \\qquad \\delta_B = \\delta \\cdot r$$\n\n> 注：原卷最后一项印刷作 $\\delta_B = \\delta_r$。\n\n$$F = \\frac{5}{4}mg$$",
+          "answer_figures": [
+            {
+              "id": "2018-2019_a4_1",
+              "page": 35,
+              "caption": "题四虚位移与瞬心分析图",
+              "bbox_norm": [
+                0.01,
+                0.722,
+                0.28,
+                0.916
+              ],
+              "path": "assets/figures/2018-2019_a4_1.png"
+            }
+          ],
+          "exam_points_note": "虚位移原理",
+          "source_question_pages": [
+            31
+          ],
+          "source_answer_pages": [
+            35,
+            36
+          ],
+          "year": "2018-2019",
+          "exam_title": "2018-2019学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2018-2019-Q5",
+          "number": 5,
+          "label": "五",
+          "score": 20,
+          "track": "通用",
+          "primary_chapter": "第8章 动能定理",
+          "chapters": [
+            "第8章 动能定理",
+            "第9章 动量原理"
+          ],
+          "topics": [
+            "曲柄连杆滑块机构",
+            "系统动能计算",
+            "系统动量计算",
+            "系统动量矩计算"
+          ],
+          "statement_md": "五、（20 分）图示处于同一铅垂平面内的曲柄—连杆—滑块机构，已知 $OA=r$，$AB=5r$，轴 $O$ 到水平滑道的铅垂距离为 $h=4r$，均质细直杆 $OA$ 的质量为 $m$，均质细直杆 $AB$ 的质量为 $5m$，不计滑块 $B$ 的质量，杆 $OA$ 以匀角速度 $\\omega$ 绕定轴 $O$ 顺时针转动。试求图示位置：\n\n（1）系统的动能；（2）系统的动量；（3）系统对点 $O$ 的动量矩。",
+          "figures": [
+            {
+              "id": "2018-2019_q5",
+              "page": 32,
+              "caption": "题五图",
+              "bbox_norm": [
+                0.62,
+                0.225,
+                0.978,
+                0.452
+              ],
+              "path": "assets/figures/2018-2019_q5.png"
+            }
+          ],
+          "answer_summary_md": "（1）$E_{\\text{总}} = \\frac{233}{108}mr^2\\omega^2$；（2）$\\vec{I}_{\\text{总}} = \\frac{10}{3}m\\omega r\\vec{i} - \\frac{4}{3}m\\omega r\\vec{j}$；（3）$L_{\\text{总}} = -\\frac{68}{9}mr^2\\omega$",
+          "solution_md": "（1）$OA$ 定轴转动\n\n$$E_1 = \\frac{1}{2}J_O\\omega^2 = \\frac{1}{2} \\times \\frac{1}{3}mr^2 \\cdot \\omega^2 = \\frac{1}{6}mr^2\\omega^2$$\n\n$AB$ 杆平面运动\n\n平动：\n\n$$E_2 = \\frac{1}{2}m_{AB}v_C^2 \\qquad \\left(v_C = \\frac{\\omega r \\cdot \\frac{5}{2}}{3} = \\frac{5}{6}\\omega r\\right)$$\n\n转动：\n\n$$E_3 = \\frac{1}{2}J_C\\omega_{AB}^2 \\qquad \\left(J_C = \\frac{1}{12}(5m)(5r)^2, \\quad \\omega_{AB} = \\frac{\\omega}{3}\\right)$$\n\n$$E_{\\text{总}} = E_1 + E_2 + E_3 = \\frac{233}{108}mr^2\\omega^2$$\n\n（2）\n\n$$\\vec{I}_1 = m \\vec{v}_D = -\\frac{1}{2}m\\omega r\\vec{j}$$\n\n$$\\vec{I}_2 = 5m \\vec{v}_C = \\frac{4}{6}(5m)\\omega r\\vec{i} - \\frac{1}{6}(5m)\\omega r\\vec{j}$$\n\n$$\\vec{I}_{\\text{总}} = \\vec{I}_1 + \\vec{I}_2 = \\frac{10}{3}m\\omega r\\vec{i} - \\frac{4}{3}m\\omega r\\vec{j}$$\n\n（3）\n\n$$L_1 = \\vec{r}_1 \\times \\vec{I}_1 = \\frac{1}{4}m\\omega r^2 \\quad (OA)$$\n\n$$L_2 = -\\frac{20}{3}m\\omega r^2 + \\frac{25}{12}m\\omega r^2 \\quad (AB \\text{ 平动})$$\n\n$$L_3 = J_C \\cdot \\omega_{AB} = -\\frac{1}{12}(5m)(5r)^2 \\cdot \\frac{\\omega}{3} = \\frac{125}{36}mr^2\\omega \\quad (AB \\text{ 转动})$$\n\n$$L_{\\text{总}} = -\\frac{68}{9}mr^2\\omega$$\n\n> 注：原卷印刷中将多处数字 `5` 误印为字母 `s`（如 $5m$ 印为 $s_m$ 或 $S_m$、$5/6$ 印为 $s/6$、$25/12$ 印为 $2s/12$、$(5r)^2$ 印为 $(sl)^2$ 或 $(54)^2$），乘号 $\\times$ 误印为 $X$，$\\omega_{AB}$ 误印为 $\\omega_{AD}$ 或 $\\omega_{BD}$，此处已校正明显排印错误并保留原卷推导结果。",
+          "answer_figures": [
+            {
+              "id": "2018-2019_a5_1",
+              "page": 36,
+              "caption": "题五速度瞬心与运动分析图",
+              "bbox_norm": [
+                0.085,
+                0.295,
+                0.455,
+                0.515
+              ],
+              "path": "assets/figures/2018-2019_a5_1.png"
+            }
+          ],
+          "exam_points_note": "动能、动量、角动量计算",
+          "source_question_pages": [
+            32
+          ],
+          "source_answer_pages": [
+            36,
+            37
+          ],
+          "year": "2018-2019",
+          "exam_title": "2018-2019学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2018-2019-Q6",
+          "number": 6,
+          "label": "六",
+          "score": 18,
+          "track": "通用",
+          "primary_chapter": "第10章 达朗贝尔原理",
+          "chapters": [
+            "第10章 达朗贝尔原理",
+            "第3章 复合运动"
+          ],
+          "topics": [
+            "达朗贝尔原理",
+            "动静法",
+            "复合运动加速度分析",
+            "定轴转动刚体惯性力系简化"
+          ],
+          "statement_md": "六、（18 分）图示系统处于同一铅垂平面内，均质细长直杆 $OA$ 的质量为 $m$，长度为 $l$，可绕定轴 $O$ 转动，其 $A$ 端与一质量不计的套筒铰接；均质细长直杆 $BE$ 的质量为 $2m$，长度为 $2l$，穿过套筒，可绕定轴 $B$ 转动。若系统于图示位置无初速释放，不计各铰链及各接触处摩擦，试求释放瞬时两杆的角加速度。",
+          "figures": [
+            {
+              "id": "2018-2019_q6",
+              "page": 32,
+              "caption": "题六图",
+              "bbox_norm": [
+                0.715,
+                0.608,
+                0.978,
+                0.842
+              ],
+              "path": "assets/figures/2018-2019_q6.png"
+            }
+          ],
+          "answer_summary_md": "$OA$ 杆角加速度 $\\alpha_{OA} = \\frac{18}{41}\\sqrt{3}\\frac{g}{l}$；$BD$ 杆角加速度 $\\alpha_{BD} = \\frac{9}{41}\\sqrt{3}\\frac{g}{l}$",
+          "solution_md": "$$\\vec{a}_a^t + \\vec{a}_a^n = \\vec{a}_e^t + \\vec{a}_e^n + \\vec{a}_r + \\vec{a}_c$$\n\n| 项目 | $a_a^t$ | $a_a^n$ | $a_e^t$ | $a_e^n$ | $a_r$ | $a_c$ |\n|---|---|---|---|---|---|---|\n| 大小 | $\\alpha_{OA} \\cdot l$? | $0$ | $\\alpha_{BD}\\frac{3}{2}l$? | $0$ | ? | $0$ |\n| 方向 | $\\checkmark$ | | $\\checkmark$ | | $\\checkmark$ | |\n\n$a_a = 2a_e$，即 $\\alpha_{OA} = 2\\alpha_{BD}$\n\n由达朗贝尔原理\n\n$$F_{i_1} = m \\cdot \\alpha_{OA} \\cdot \\frac{l}{2}, \\qquad F_{i_2} = 2m \\cdot \\alpha_{BD} \\cdot l$$\n\n$$M_{i_1} = \\frac{1}{3}ml^2 \\cdot \\alpha_{OA}, \\qquad M_{i_2} = \\frac{1}{3}m(2l)^2 \\cdot \\alpha_{BD}$$\n\n对于 $BE$ 杆\n\n$$\\sum M_B(F) = 0 \\qquad F_{i_2} \\cdot l - F_A \\cdot \\frac{3}{2}l + M_{i_2} = 0$$\n\n$$m\\alpha_{OA}l^2 - F_A \\cdot \\frac{3}{2}l + \\frac{4}{3}ml^2 \\cdot \\frac{1}{2}\\alpha_{OA} = 0$$\n\n> 注：原卷上式首项误印为 $m\\alpha_{OA}l$（漏印平方），下方求解结果按 $m\\alpha_{OA}l^2$ 计算。\n\n$$F_A = \\frac{10}{9}ml\\alpha_{OA}$$\n\n对 $OA$ 部分\n\n$$\\sum M_O(F) = 0 \\qquad F_A \\cdot \\frac{l}{2} + F_{i_1} \\cdot \\frac{l}{2} + M_{i_1} - mg \\cdot \\frac{\\sqrt{3}}{2}l = 0$$\n\n解得：\n\n$$\\alpha_{OA} = \\frac{18}{41}\\sqrt{3}\\frac{g}{l}$$\n\n即 $OA$ 杆角加速度 $\\alpha_{OA} = \\frac{18}{41}\\sqrt{3}\\frac{g}{l}$\n\n$BD$ 杆角加速度 $\\alpha_{BD} = \\frac{9}{41}\\sqrt{3}\\frac{g}{l}$",
+          "answer_figures": [
+            {
+              "id": "2018-2019_a6_1",
+              "page": 37,
+              "caption": "题六加速度与达朗贝尔惯性力受力分析图",
+              "bbox_norm": [
+                0.022,
+                0.398,
+                0.278,
+                0.625
+              ],
+              "path": "assets/figures/2018-2019_a6_1.png"
+            }
+          ],
+          "exam_points_note": "达朗贝尔原理",
+          "source_question_pages": [
+            32
+          ],
+          "source_answer_pages": [
+            37,
+            38
+          ],
+          "year": "2018-2019",
+          "exam_title": "2018-2019学年第一学期期末考试试卷"
+        }
+      ]
+    },
+    {
+      "year": "2017-2018",
+      "title": "2017-2018学年第一学期期末考试试卷",
+      "term": "第一学期期末考试",
+      "source_question_pages": [
+        39,
+        40,
+        41
+      ],
+      "source_answer_pages": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "questions": [
+        {
+          "id": "2017-2018-Q1",
+          "number": 1,
+          "label": "一",
+          "score": 18,
+          "track": "通用",
+          "primary_chapter": "第2章 刚体的平面运动",
+          "chapters": [
+            "第2章 刚体的平面运动"
+          ],
+          "topics": [
+            "刚体平面运动",
+            "速度瞬心法",
+            "基点法",
+            "加速度分析",
+            "纯滚动"
+          ],
+          "statement_md": "图示机构位于同一铅垂平面内，鼓轮 $D$ 的内半径为 $r$、外半径为 $R=2r$，其内轮可在水平轨道上作纯滚动；长度为 $l=\\frac{3\\sqrt{3}}{2}r$ 的杆 $AB$，一端与鼓轮外缘铰接，另一端与销钉 $B$ 铰接；销钉 $B$ 以匀速率 $v$ 在半径为 $R=2r$ 的圆弧形滑道内运动。图示瞬时，杆 $AB$ 位于水平位置，$AD$ 连线位于铅垂位置，$OB$ 连线与水平线夹角为 $30^\\circ$，试求该瞬时：\n\n（1）鼓轮 $D$ 的角速度和杆 $AB$ 的角速度。\n（2）鼓轮 $D$ 的角加速度和杆 $AB$ 的角加速度。",
+          "figures": [
+            {
+              "id": "2017-2018_q1",
+              "page": 39,
+              "caption": "题一图",
+              "bbox_norm": [
+                0.54,
+                0.25,
+                0.9,
+                0.45
+              ],
+              "path": "assets/figures/2017-2018_q1.png"
+            }
+          ],
+          "answer_summary_md": "（1）$\\omega_0 = \\frac{v}{6r}$，$\\omega_{AB} = \\frac{v}{3r}$；（2）$\\alpha_{OA} = \\frac{5}{36}\\sqrt{3}\\frac{v^2}{r^2}$，$\\alpha_{OB} = \\frac{2\\sqrt{3}}{27}\\frac{v^2}{r^2}$。",
+          "solution_md": "（1）如图所示，杆 $AB$ 的瞬心为 $P$\n\n$$|PA| = \\frac{3}{2}r \\qquad |PB| = 3r$$\n\n$$\\omega_{AB} = \\frac{v_B}{|PB|} = \\frac{v}{3r}$$\n\n$$V_a = \\omega_{AB} \\cdot |PA| = \\frac{v}{2}$$\n\n$O$ 为鼓轮瞬心\n\n$$\\omega_0 = \\frac{v_A}{|OA|} = \\frac{v}{6r}$$\n\n（2）以 $B$ 为基点，研究 $A$ 的运动\n\n$B$ 作匀速圆周运动，$A$ 作平面运动\n\n$$\\boldsymbol{a}_A^t + \\boldsymbol{a}_A^n = \\boldsymbol{a}_B^n + \\boldsymbol{a}_{BA}^n + \\boldsymbol{a}_{BA}^t$$\n\n| 分量 | $a_A^t$ | $a_A^n$ | $a_B^n$ | $a_{BA}^n$ | $a_{BA}^t$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| 大小 | $\\alpha_{OA} 3r?$ | $\\omega_0^2 3r\\,\\checkmark$ | $\\frac{v^2}{R}\\,\\checkmark$ | $\\omega_{AB}^2 l\\,\\checkmark$ | $\\alpha_{AB}\\cdot l?$ |\n| 方向 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ |\n\n可解\n\n$x$ 方向：$a_A^t = a_{BA}^n + a_B^n \\cdot \\cos 30^\\circ$\n\n解得：\n\n$$\\alpha_{OA} = \\frac{5}{36}\\sqrt{3}\\frac{v^2}{r^2}$$\n\n$y$ 方向：$a_A^n = a_{BA}^t - a_B^n \\cdot \\sin 30^\\circ$\n\n解得：\n\n$$\\alpha_{OB} = \\frac{2\\sqrt{3}}{27}\\frac{v^2}{r^2}$$",
+          "answer_figures": [
+            {
+              "id": "2017-2018_a1_1",
+              "page": 42,
+              "caption": "题一速度瞬心分析图",
+              "bbox_norm": [
+                0.06,
+                0.185,
+                0.365,
+                0.355
+              ],
+              "path": "assets/figures/2017-2018_a1_1.png"
+            },
+            {
+              "id": "2017-2018_a1_2",
+              "page": 42,
+              "caption": "题一加速度矢量分析图",
+              "bbox_norm": [
+                0.065,
+                0.615,
+                0.3,
+                0.758
+              ],
+              "path": "assets/figures/2017-2018_a1_2.png"
+            }
+          ],
+          "exam_points_note": "瞬心法、加速度合成定理",
+          "source_question_pages": [
+            39
+          ],
+          "source_answer_pages": [
+            42,
+            43
+          ],
+          "year": "2017-2018",
+          "exam_title": "2017-2018学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2017-2018-Q2",
+          "number": 2,
+          "label": "二",
+          "score": 17,
+          "track": "通用",
+          "primary_chapter": "第3章 复合运动",
+          "chapters": [
+            "第3章 复合运动",
+            "第2章 刚体的平面运动"
+          ],
+          "topics": [
+            "点的合成运动",
+            "速度合成定理",
+            "加速度合成定理",
+            "科氏加速度",
+            "刚体平面运动",
+            "纯滚动"
+          ],
+          "statement_md": "图示平面机构，半径为 $r$ 的圆盘在半径为 $R=\\frac{5}{2}r$ 的凹圆面上以匀角速度 $\\omega_0$ 作顺时针转向的纯滚动，直杆 $AB$ 放置于可绕定轴 $D$ 转动的套筒内，其 $A$ 端与圆盘在盘缘处铰接。图示瞬时，$O_1O$ 连线位于铅垂位置，杆 $AB$ 恰好与圆盘的半径 $AO$ 重合，试求该瞬时杆 $AB$ 的角速度 $\\omega_{AB}$ 和角加速度 $\\alpha_{AB}$。",
+          "figures": [
+            {
+              "id": "2017-2018_q2",
+              "page": 39,
+              "caption": "题二图",
+              "bbox_norm": [
+                0.52,
+                0.616,
+                0.895,
+                0.78
+              ],
+              "path": "assets/figures/2017-2018_q2.png"
+            }
+          ],
+          "answer_summary_md": "$\\omega_{AB} = \\frac{1}{2}\\omega_0$，$\\alpha_{AB} = 0$。",
+          "solution_md": "以 $D$ 点为基点，研究 $A$ 的运动\n\n$$\\boldsymbol{v}_a = \\boldsymbol{v}_e + \\boldsymbol{v}_r$$\n\n| 分量 | $v_a$ | $v_e$ | $v_r$ |\n| :--- | :---: | :---: | :---: |\n| 大小 | $\\sqrt{3}\\omega_0 r$ | $?$ | $?$ |\n| 方向 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ |\n\n可解：$v_a \\cdot \\cos 30^\\circ = v_e \\Rightarrow v_e = \\frac{3}{2}\\omega_0 r$\n\n$$\\omega_{AB} = \\frac{v_e}{3r} = \\frac{1}{2}\\omega_0 \\qquad v_r = \\frac{\\sqrt{3}}{2}\\omega_0 r$$\n\n以 $O$ 为基点，分析 $A$ 运动\n\n$\\boldsymbol{a}_A = \\boldsymbol{a}_O + \\boldsymbol{a}_{OA}^n$ 可解\n\n以 $O$ 为基点，研究 $A$ 运动\n\n$$\\boldsymbol{a}_A = \\boldsymbol{a}_e^n + \\boldsymbol{a}_e^t + \\boldsymbol{a}_r + \\boldsymbol{a}_c$$\n\n| 分量 | $a_A$ | $a_e^n$ | $a_e^t$ | $a_r$ | $a_c$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| 大小 | $\\checkmark$ | $3\\omega_{AB}^2 r$ | $\\alpha_{AB}\\cdot 3r?$ | $?$ | $2\\omega_e \\times v_r\\,\\checkmark$ |\n| 方向 | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ | $\\checkmark$ |\n\n可解\n\n$x$ 方向：$a_O \\cdot \\cos 30^\\circ = a_c + a_e^t$，解得 $\\alpha_{AB} = 0$。",
+          "answer_figures": [
+            {
+              "id": "2017-2018_a2_1",
+              "page": 43,
+              "caption": "题二速度合成分析图",
+              "bbox_norm": [
+                0.01,
+                0.38,
+                0.322,
+                0.535
+              ],
+              "path": "assets/figures/2017-2018_a2_1.png"
+            },
+            {
+              "id": "2017-2018_a2_2",
+              "page": 44,
+              "caption": "题二加速度合成分析图",
+              "bbox_norm": [
+                0.08,
+                0.085,
+                0.43,
+                0.212
+              ],
+              "path": "assets/figures/2017-2018_a2_2.png"
+            }
+          ],
+          "exam_points_note": "速度、加速度合成定理",
+          "source_question_pages": [
+            39
+          ],
+          "source_answer_pages": [
+            43,
+            44
+          ],
+          "year": "2017-2018",
+          "exam_title": "2017-2018学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2017-2018-Q3",
+          "number": 3,
+          "label": "三",
+          "score": 18,
+          "track": "通用",
+          "primary_chapter": "第6章 力系的平衡",
+          "chapters": [
+            "第6章 力系的平衡",
+            "第5章 力系的简化"
+          ],
+          "topics": [
+            "平面任意力系平衡",
+            "物体系平衡",
+            "三角形分布载荷简化",
+            "固定端约束力"
+          ],
+          "statement_md": "图示系统位于铅垂平面内，$O$ 端固支的杆 $OA$ 与杆 $AC$ 在点 $A$ 铰接，固定于杆 $AC$ 上的销钉 $B$ 放置于 $H$ 端铰支的直角折杆 $DGH$ 的直滑槽内，杆 $AD$ 铰接于 $A$、$D$ 两点，系统作用了如图所示的最大集度为 $q$ 的三角形分布载荷、集中力 $F$ 和集中力偶 $M$，已知 $F=2qa$，$M=3qa^2$，不计各构件自重及各铰接处和滑槽的摩擦，试求系统在固支端 $O$ 处的全部约束力。",
+          "figures": [
+            {
+              "id": "2017-2018_q3",
+              "page": 40,
+              "caption": "题三图",
+              "bbox_norm": [
+                0.645,
+                0.22,
+                0.995,
+                0.415
+              ],
+              "path": "assets/figures/2017-2018_q3.png"
+            }
+          ],
+          "answer_summary_md": "$F_{XO} = \\frac{4}{3}\\sqrt{3}qa$，$F_{YO} = qa$，$M_O = \\frac{29}{2}qa^2$。",
+          "solution_md": "对杆 $ABC$\n\n$$\\sum M_A(F) = 0 \\qquad F \\cdot 3a - F_B \\cdot a = 0 \\qquad F_B = 3F$$\n\n对杆 $DGH$\n\n$$\\sum M_H(F) = 0 \\qquad -F_D \\cdot \\frac{3a}{2}\\sqrt{3} + F_B \\cdot a - \\frac{3}{2}qa \\cdot 2a = 0 \\qquad F_D = \\frac{2}{3}\\sqrt{3}qa$$\n\n$$\\sum X = 0 \\qquad F_{XH} + F_D \\cdot \\sin 30^\\circ = 0 \\qquad F_{XH} = -\\frac{\\sqrt{3}}{3}qa$$\n\n$$\\sum Y = 0 \\qquad F_B + F_{YH} = F_D \\cdot \\cos 30^\\circ + \\frac{3}{2}qa \\qquad F_{YH} = -\\frac{1}{2}qa$$\n\n对整体\n\n$$\\sum M_O(F) = 0 \\qquad M_O + F_{YH} \\cdot 4a - F \\cdot \\cos 30^\\circ \\cdot \\frac{3\\sqrt{3}}{2}a - F \\cdot \\sin 30^\\circ \\cdot 3a + \\frac{3}{2}qa \\cdot 2a - M = 0$$\n\n解得：$M_O = \\frac{29}{2}qa^2$（原卷印作 $M = \\frac{29}{2}qa^2$）\n\n$$\\sum X = 0 \\qquad F_{XO} - F \\cdot \\cos 30^\\circ - F_{XH} = 0 \\qquad F_{XO} = \\frac{4}{3}\\sqrt{3}qa$$\n\n$$\\sum Y = 0 \\qquad F_{YO} - F \\cdot \\sin 30^\\circ = \\frac{3}{2}qa + F_{YH} \\qquad F_{YO} = qa$$",
+          "answer_figures": [
+            {
+              "id": "2017-2018_a3_1",
+              "page": 44,
+              "caption": "题三整体受力图",
+              "bbox_norm": [
+                0.09,
+                0.325,
+                0.495,
+                0.52
+              ],
+              "path": "assets/figures/2017-2018_a3_1.png"
+            },
+            {
+              "id": "2017-2018_a3_2",
+              "page": 44,
+              "caption": "题三杆ABC受力图",
+              "bbox_norm": [
+                0.095,
+                0.545,
+                0.24,
+                0.682
+              ],
+              "path": "assets/figures/2017-2018_a3_2.png"
+            },
+            {
+              "id": "2017-2018_a3_3",
+              "page": 44,
+              "caption": "题三杆DGH受力图",
+              "bbox_norm": [
+                0.095,
+                0.742,
+                0.41,
+                0.872
+              ],
+              "path": "assets/figures/2017-2018_a3_3.png"
+            }
+          ],
+          "exam_points_note": "静力学基本方程",
+          "source_question_pages": [
+            40
+          ],
+          "source_answer_pages": [
+            44,
+            45
+          ],
+          "year": "2017-2018",
+          "exam_title": "2017-2018学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2017-2018-Q4",
+          "number": 4,
+          "label": "四",
+          "score": 12,
+          "track": "通用",
+          "primary_chapter": "第11章 虚位移原理",
+          "chapters": [
+            "第11章 虚位移原理"
+          ],
+          "topics": [
+            "虚位移原理",
+            "瞬心法求虚位移",
+            "固定端约束力偶"
+          ],
+          "statement_md": "平面结构的几何尺寸和受力如图所示，已知 $M=2Fa$，不计各构件自重和各处摩擦，试用虚位移原理求固支端 $O$ 处的约束力偶 $M_O$。",
+          "figures": [
+            {
+              "id": "2017-2018_q4",
+              "page": 40,
+              "caption": "题四图",
+              "bbox_norm": [
+                0.595,
+                0.61,
+                0.98,
+                0.8
+              ],
+              "path": "assets/figures/2017-2018_q4.png"
+            }
+          ],
+          "answer_summary_md": "$M_O = \\left(\\frac{2}{3} + \\frac{\\sqrt{6}}{2}\\right)\\cdot Fa$。",
+          "solution_md": "设 $OA$ 杆微小位移 $\\delta$\n\n由几何关系可知 $P$ 为杆 $AB$、$CD$ 瞬心\n\n$$\\delta_D = \\delta \\cdot OD \\qquad \\delta_{CD} = \\delta \\cdot \\frac{OD}{PD} = \\frac{1}{3}\\delta \\qquad \\delta_B = 2\\sqrt{2}\\delta a \\qquad \\delta_H = \\frac{1}{2}\\delta_B = \\sqrt{2}\\delta a$$\n\n$$\\delta W = M_O \\cdot \\delta - M \\cdot \\delta_{CD} - F \\cdot \\delta_H \\cdot \\cos 30^\\circ = 0$$\n\n$$M_O = \\left(\\frac{2}{3} + \\frac{\\sqrt{6}}{2}\\right) \\cdot Fa$$",
+          "answer_figures": [
+            {
+              "id": "2017-2018_a4_1",
+              "page": 45,
+              "caption": "题四虚位移与瞬心分析图",
+              "bbox_norm": [
+                0.015,
+                0.455,
+                0.34,
+                0.722
+              ],
+              "path": "assets/figures/2017-2018_a4_1.png"
+            }
+          ],
+          "exam_points_note": "虚位移原理",
+          "source_question_pages": [
+            40
+          ],
+          "source_answer_pages": [
+            45,
+            46
+          ],
+          "year": "2017-2018",
+          "exam_title": "2017-2018学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2017-2018-Q5",
+          "number": 5,
+          "label": "五",
+          "score": 20,
+          "track": "通用",
+          "primary_chapter": "第9章 动量原理",
+          "chapters": [
+            "第9章 动量原理",
+            "第8章 动能定理",
+            "第3章 复合运动"
+          ],
+          "topics": [
+            "刚体动能",
+            "质点系动量",
+            "对定点动量矩",
+            "转动惯量",
+            "速度合成定理"
+          ],
+          "statement_md": "图示平面机构，均质细直杆 $OA$ 和 $AB$ 的质量均为 $m$，长度分别为 $OA=\\sqrt{3}l$，$AB=2l$，$OD=l$。图示瞬时，杆 $OA$ 与水平线夹角为 $30^\\circ$，已知杆 $OA$ 的角速度为 $\\omega_0$，转向为逆时针，不计套筒的质量，试求该瞬时系统的动能、动量和对点 $O$ 的动量矩。",
+          "figures": [
+            {
+              "id": "2017-2018_q5",
+              "page": 41,
+              "caption": "题五图",
+              "bbox_norm": [
+                0.635,
+                0.205,
+                0.915,
+                0.435
+              ],
+              "path": "assets/figures/2017-2018_q5.png"
+            }
+          ],
+          "answer_summary_md": "$E_{\\text{总}} = \\frac{7}{24}ml^2\\omega_0^2$，$I_{\\text{总}} = \\frac{1}{2}ml\\omega_0$，$L_{\\text{总}} = \\left(\\frac{\\sqrt{3}+2}{6}\\right)ml^2\\omega_0$。",
+          "solution_md": "动能包括 $AB$、$OA$ 转动动能\n\n$$v_e = \\frac{\\sqrt{3}}{2}v_a \\qquad \\omega_{AB} = \\frac{\\sqrt{3}}{2}\\omega_0$$\n\n$$E_1 = \\frac{1}{2}\\cdot\\frac{1}{3}ml^2 \\cdot \\omega_0^2 = \\frac{1}{6}ml^2\\omega_0^2$$\n\n$$E_2 = \\frac{1}{2} \\cdot \\frac{1}{12}m(2l)^2 \\cdot \\omega_{AB}^2 = \\frac{1}{8}ml^2\\omega_0^2$$\n\n$$E_{\\text{总}} = E_1 + E_2 = \\frac{7}{24}ml^2\\omega_0^2$$\n\n动量包括 $AB$、$OA$ 动量\n\n$$I_1 = 0 \\qquad I_2 = m \\cdot \\omega_0 \\cdot \\frac{l}{2}$$\n\n$$I_{\\text{总}} = I_1 + I_2 = \\frac{1}{2}ml\\omega_0$$\n\n动量矩包括 $AB$，$OA$ 转动动量矩\n\n$$L_1 = J_{AB} \\cdot \\omega_{AB} = \\frac{\\sqrt{3}}{6}m\\omega_0 l^2$$\n\n$$L_2 = J_{OA} \\cdot \\omega_{OA} = \\frac{1}{3}ml^2\\omega_0$$\n\n$$L_{\\text{总}} = L_1 + L_2 = \\left(\\frac{\\sqrt{3}+2}{6}\\right)ml^2\\omega_0$$",
+          "answer_figures": [
+            {
+              "id": "2017-2018_a5_1",
+              "page": 46,
+              "caption": "题五速度分析图",
+              "bbox_norm": [
+                0.085,
+                0.142,
+                0.27,
+                0.338
+              ],
+              "path": "assets/figures/2017-2018_a5_1.png"
+            }
+          ],
+          "exam_points_note": "动能、动量、角动量计算",
+          "source_question_pages": [
+            41
+          ],
+          "source_answer_pages": [
+            46
+          ],
+          "year": "2017-2018",
+          "exam_title": "2017-2018学年第一学期期末考试试卷"
+        },
+        {
+          "id": "2017-2018-Q6",
+          "number": 6,
+          "label": "六",
+          "score": 15,
+          "track": "通用",
+          "primary_chapter": "第10章 达朗贝尔原理",
+          "chapters": [
+            "第10章 达朗贝尔原理",
+            "第2章 刚体的平面运动"
+          ],
+          "topics": [
+            "达朗贝尔原理",
+            "动静法",
+            "偏心圆盘纯滚动",
+            "惯性力与惯性力偶",
+            "地面约束反力"
+          ],
+          "statement_md": "质量为 $m$、半径为 $r$ 的非均质圆盘，其质心 $C$ 离圆心 $A$ 的距离 $e=\\frac{3}{8}r$，圆盘对过质心且垂直于盘面的轴的回转半径 $\\rho_C=\\frac{\\sqrt{7}}{8}r$，圆盘在其自身重力作用下沿水平地面作纯滚动，已知图示位置（$AC$ 连线位于水平位置），圆盘的角速度为 $\\omega=\\sqrt{\\frac{g}{3r}}$，试求该位置圆盘的角加速度及地面对圆盘的约束力。",
+          "figures": [
+            {
+              "id": "2017-2018_q6",
+              "page": 41,
+              "caption": "题六图",
+              "bbox_norm": [
+                0.67,
+                0.7,
+                0.915,
+                0.86
+              ],
+              "path": "assets/figures/2017-2018_q6.png"
+            }
+          ],
+          "answer_summary_md": "$\\alpha = \\frac{256ge}{192e^2 + 21r^2}$，$F_f = \\frac{mge}{3r}$，$F_N = mg - me\\alpha$（$\\alpha$ 代入）。",
+          "solution_md": "以 $A$ 为基点，分析 $C$ 运动\n\n$$\\boldsymbol{a}_c = \\boldsymbol{a}_A + \\boldsymbol{a}_{AC}^n + \\boldsymbol{a}_{AC}^t$$\n\n| 分量 | $a_c$ | $a_A$ | $a_{AC}^n$ | $a_{AC}^t$ |\n| :--- | :---: | :---: | :---: | :---: |\n| 大小 | $?$ | $0$ | $\\omega^2 e$ | $\\alpha e$ |\n| 方向 | $\\checkmark$ | | $\\checkmark$ | $\\checkmark$ |\n\n$$\\boldsymbol{a}_c = \\boldsymbol{a}_{AC}^n + \\boldsymbol{a}_{AC}^t$$\n\n由达朗贝尔原理\n\n$$F_{ix} = m a_{AC}^n \\qquad F_{iy} = m a_{AC}^t \\qquad M_i = J_c \\alpha$$\n\n$$\\sum M_P(F) = 0 \\qquad (F_{iy} - mg)e + M_i = F_{ix} r$$\n\n$$\\alpha = \\frac{256ge}{192e^2 + 21r^2}$$\n\n$$\\sum X = 0 \\qquad F_f = F_{ix} = m\\omega^2 e = \\frac{mge}{3r}$$\n\n$$\\sum Y = 0 \\qquad F_N + F_{iy} = mg \\qquad F_N = mg - me\\alpha \\quad (\\alpha\\text{ 代入})$$",
+          "answer_figures": [
+            {
+              "id": "2017-2018_a6_1",
+              "page": 47,
+              "caption": "题六受力与加速度分析图",
+              "bbox_norm": [
+                0.015,
+                0.09,
+                0.475,
+                0.278
+              ],
+              "path": "assets/figures/2017-2018_a6_1.png"
+            }
+          ],
+          "exam_points_note": "达朗贝尔原理",
+          "source_question_pages": [
+            41
+          ],
+          "source_answer_pages": [
+            46,
+            47
+          ],
+          "year": "2017-2018",
+          "exam_title": "2017-2018学年第一学期期末考试试卷"
+        }
+      ]
+    }
+  ]
+}

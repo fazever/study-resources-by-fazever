@@ -15,6 +15,7 @@
 | 专题 / 课程 | 分类 | 内容概览 | 状态 |
 | :--- | :--- | :--- | :--- |
 | [北京理工大学 · 复变函数与积分变换](BIT-complex-analysis/) | 大学课程 · 数学 | 历年试卷（校内版、统一排版版、原 PDF、早年汇编）、Markdown 题目转录、分章练习与复习提纲 | 已整理 |
+| [北京理工大学 · 理论力学](BIT-theoretical-mechanics/) | 大学课程 · 力学 | 2017–2023 期末真题（重排空白答题版 / 参考答案版 PDF）、按教材 12 章归类的分章专题刷题卷与答案、Markdown+LaTeX 结构化题库及重排脚本 | 已整理 |
 
 > 持续更新中。欢迎通过 [Issue](https://github.com/fazever/study-resources-by-fazever/issues/new/choose) 分享资料、反馈勘误或提出想看的专题。
 
